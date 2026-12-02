@@ -1,0 +1,459 @@
+﻿ID,Review,Category,Gold,Predicted,Error_type,Predicted_confidence
+R001,mujhe mesho Bahut acha lagaaa ❤️😘,Delivery,None,Positive,false_positive_aspect,0.7637
+R007,150 ka hi order pr free delivery kr rakhi hai na chahte hue bhi 150 se uper ka order Krna padta hai,Delivery,None,Negative,false_positive_aspect,0.961
+R009,bhim app se cashback dikhate ho. kitne takk ka bhi order krlo. koi Cash back nahi ata,Delivery,None,Negative,false_positive_aspect,0.4952
+R011,ye to achhi baat hai isme exact 10 mint k andar delevery ho jata hai but isme lagbhag sare product mehnge dete hai isliye mai ye jyada use nhi karti,Delivery,Positive,None,missed_aspect,
+R016,bahut achcha hai meesho bahut acche se product aate Hain acche se,Delivery,None,Positive,false_positive_aspect,0.8549
+R017,ye ek acha app h lekin ispr agr koi galt product akata h ya defective to duniya ki bahs krne ke bad bhi return nahi krte h isliye mujhe ye app jaldi delevery karne me acha h but coust bht h charges bht h,Delivery,Positive,None,missed_aspect,
+R021,nykaa app se wrong expiry date and open product deliver hone par aap complaint kijiye to unexpected response de ge aur product ki koi responsibility nhi le ge . koi product to inke real cost se jyada cost k hote hain .,Delivery,None,Negative,false_positive_aspect,0.9086
+R024,aapke delivery partners ke paas khule paise nhi hote customer bhi kb tk khule paise dega how we arrange,Delivery,None,Negative,false_positive_aspect,0.95
+R028,new number per order karna per sasta milega bad me mahenga milta hai,Delivery,None,Negative,false_positive_aspect,0.5322
+R033,pathetic application ek order ko 15 -15 din rok ke rakhte hai na delivery karte hai na reject karte hai bus customer ko pareshan karte hai pathetic never shop with meesho,Delivery,Negative,None,missed_aspect,
+R036,service hai aur fast service hai,Delivery,Positive,None,missed_aspect,
+R052,order baar-baar cancel hote hain aur book nahin Ho paate,Delivery,None,Negative,false_positive_aspect,0.5602
+R057,refrel cod nhi aata hai,Delivery,None,Negative,false_positive_aspect,0.9418
+R059,Khandwa me blinkit available hai par aa nhi raha fir kai ka app bakwaas,Delivery,Negative,None,missed_aspect,
+R069,Mera prodect nhi aa raha hh,Delivery,Negative,None,missed_aspect,
+R072,kuch samj me nahi aata butt boht achaa h,Delivery,None,Negative,false_positive_aspect,0.544
+R085,"refund process is too good and quick, products qualities also good, and one thing that I really appreciate is delivery, some time little bit delay ho jata hai but rare hi case me , baki sb perfect hai",Delivery,Neutral,Positive,sentiment_mismatch,0.9492
+R091,"app accha hai , delevery time par aati hai , lekin Packaging Bahut he kharab hai matlab packaging hai he nahi seedha product Haath main thama dete hai koi packaging hoti he nahi",Delivery,Positive,Negative,sentiment_mismatch,0.895
+R095,mja aavi giyo bhai sahab,Delivery,None,Positive,false_positive_aspect,0.5435
+R493,galti se bhi is app se kuchh mat khareed lena Maine order kiya tha aur phone pay bhi kar diya tha aur ek ek din karke date aage badhaye Ja Rahe the FIR isliye maine cancel Kiya order aur mere paise bhi mujhe wapas nahin mile aur is app mein itna bekar hai ki ismein call karke kuchh poochh bhi nahin sakte kya hai kya nahin aur yah bhi hai ki agar aapko Koi product inhone bhej diya hai aur vah aapko pasand nahin Aaye to aap pasand nahin aaya to bhi aap use return kar hi nahin sakte,Delivery,Negative,None,missed_aspect,
+R502,kyunki kaha tha ki ek rupaye mein beauty product hai lekin vah rs 1 nahin jitna ka de raha hai aur bol raha tha ki rs 1,Delivery,None,Negative,false_positive_aspect,0.6347
+R504,time per aap mera order pahuncha dena,Delivery,Neutral,Negative,sentiment_mismatch,0.7829
+R505,product ache hai but 200 price hai to 300 le lete hai ye log or gift milega karke or add karne bolte hai or add karo to price uske actual price se jyada ho jata hai delivery charge hi 60 hai mehnge product pe thoda discount hona chahiye sirf likhne se nhi hota hai atleast expensive product per 30 rupees dilivery charge lena chahiye this is why iam disappointed 😞,Delivery,None,Negative,false_positive_aspect,0.4562
+R507,packing acchi thi product bhi acche Hain but ek problem hai delivery ki delivery wale Ne mujhe 11:00 call karke 2:00 aaya dene,Delivery,Negative,Positive,sentiment_mismatch,0.5074
+R516,meesho pe kuch order karne jao to login karne batara bar bar so koi help karo is problem ko solve karne me,Delivery,None,Negative,false_positive_aspect,0.6763
+R518,panir roti order kiya tha but roti acchi nahi aayi bhut bekar thi,Delivery,None,Negative,false_positive_aspect,0.9285
+R523,bhot hi bekar service hai koi chat support nahi ekdam bakwass service,Delivery,None,Negative,false_positive_aspect,0.8939
+R527,"Overall quit ok app. 1. Has bugs - quite often they show large number of phones but with remark ""Currently Undeliverable at your location"" !!! this despite choosing ""Exclude out of stock"". irritating and frustrating. if you cannot deliver why are you showing it to me. for my general product info I have Google. When I come to you I want to know if can buy from you. And one off product is understandable. All products say the same. It's like telling me aapko nahi bechunga.",Delivery,None,Negative,false_positive_aspect,0.9586
+R541,sahi aap hai mast hai per free delivery 149 me deta hai 🥲 per,Delivery,None,Negative,false_positive_aspect,0.8929
+R542,"very disappointed. pehle bolte hai ki free gifts bhi denge aur phir order confirm hone k baad, they cancel out the free gifts",Delivery,None,Negative,false_positive_aspect,0.8761
+R549,ge ghatiya app h koi bhi product ka pickup karne nhi aata. Or helpcenter se baat karte h to kahte hi ki pickup ho jayega,Delivery,Negative,None,missed_aspect,
+R551,bahut jada accha hai ye jaldi jao daunlod karo sb log,Delivery,None,Positive,false_positive_aspect,0.82
+R554,"sends used products, return bhi nahi lete",Delivery,None,Negative,false_positive_aspect,0.7822
+R557,App acha he lekin delivery time bhi bahut jyada he. Delivery jald hona jaruri he.,Delivery,Negative,Positive,sentiment_mismatch,0.4054
+R558,vary bad aap don't buy anything from this aap i ordered soo many things at a time they didn't give dot&key serum they just exchange with cheap adivasi oil when i show them they didn't give back my money also why they don't have open box delivery then,Delivery,None,Negative,false_positive_aspect,0.949
+R560,shopsy bahut achcha app hai lekin usme cash on delivery ki suvidha ko band kar diya hai jo bilkul bhi sahi nahi hai please cash on delivery ki suvidha ko fir se chalu kare jisse Paytm ya anya pement Wale app use karne wale log bhi apna order kar sake please 🥺🥺🥺,Delivery,None,Negative,false_positive_aspect,0.5726
+R573,Yeah bahut achha hai Yeh bahut accha hai kuch bhi kharidi Ja sakti hai,Delivery,None,Positive,false_positive_aspect,0.5757
+R581,sub kuch thik hai bus jitne tarikh ko delivery dikha raha hai usi din delivery karne ko try kro ......baki sub kuch thik hai,Delivery,Neutral,Negative,sentiment_mismatch,0.9413
+R582,"The delivery is ok for me. It is my new experience for me. My first order was the product of sunscreen. Sunscreen is a good thing after a long time I am using this sunscreen. The way purple's instructions are awesome, very clear with the product. They watch the tracking and give information that the product is very respectful and kindly confirm the product is also the same as very 👍......... For me it is the right purchase app for me and my family. Thank you for your love and care.",Delivery,Neutral,Positive,sentiment_mismatch,0.9713
+R594,some products may be jesa dikhta he vesa bilkul ni hota he copy pis or alg colour k parcel received hote he,Delivery,None,Negative,false_positive_aspect,0.5504
+R600,Yeh bohte hi bedya h isam casbak bhi milta h,Delivery,None,Negative,false_positive_aspect,0.5653
+R606,Bahut jada acha he very good 👌😊😊😊😊,Delivery,None,Positive,false_positive_aspect,0.5996
+R611,items kuch jada expensive hai agar quality ko dekha jae to .. sabhi products ki quality k hisab se price jada h,Delivery,None,Negative,false_positive_aspect,0.3579
+R612,aapke dwara pahle bahut acche free baby gift aate the chai kaise bhi shopping karo ab pata nahin kyon a free baby gifts mein only marksheet dete Ho Jo bilkul Bhi Mujhe comfortable aur achcha nahin lagta Hai,Delivery,None,Positive,false_positive_aspect,0.5049
+R614,mene 1product purchase Kiya but usme cancel dikha rha tha or vo delever ho gya or febric bhot bekar nikla mere pesse waist ho kue ki usme return ka koi operation nhi aaya mene complaint bhi ki but kn hua 😐😐,Delivery,None,Negative,false_positive_aspect,0.5913
+R615,achcha nahin Hai call nahin lagta,Delivery,None,Negative,false_positive_aspect,0.7967
+R617,Esame saman wapasi ka sistam nahi he Saman lene ke bad mistek se dusra saman aa jay to wapas nhi karta,Delivery,None,Negative,false_positive_aspect,0.6289
+R622,main apna pura address daal rha hun fr bhi bar bar keh rha hai ki complete address daalo....issee fix kro,Delivery,None,Negative,false_positive_aspect,0.5882
+R625,Yah bahut real aur sahi hai iska istemal jarur,Delivery,None,Positive,false_positive_aspect,0.5259
+R011,ye to achhi baat hai isme exact 10 mint k andar delevery ho jata hai but isme lagbhag sare product mehnge dete hai isliye mai ye jyada use nhi karti,Price_Charges,Negative,None,missed_aspect,
+R016,bahut achcha hai meesho bahut acche se product aate Hain acche se,Price_Charges,None,Positive,false_positive_aspect,0.7413
+R017,ye ek acha app h lekin ispr agr koi galt product akata h ya defective to duniya ki bahs krne ke bad bhi return nahi krte h isliye mujhe ye app jaldi delevery karne me acha h but coust bht h charges bht h,Price_Charges,Negative,None,missed_aspect,
+R020,kay sarra gotegaon me mile Sakta hai ye sab,Price_Charges,None,Negative,false_positive_aspect,0.8737
+R021,nykaa app se wrong expiry date and open product deliver hone par aap complaint kijiye to unexpected response de ge aur product ki koi responsibility nhi le ge . koi product to inke real cost se jyada cost k hote hain .,Price_Charges,Negative,None,missed_aspect,
+R025,mere area me blinkit 4 din pahle hi start hua hai beshak products ki range bahut badi hai par handling fee lagana galat hai small city me Mera 1st impression 40/100 hai,Price_Charges,Negative,None,missed_aspect,
+R039,ac hai par pement jada leta hai,Price_Charges,Negative,None,missed_aspect,
+R044,your only ready to show off gifts for big order but your team didn't deliver that ... aap delivery nhi krte gifts ki agar payment zayada ho very bad totally disappointed for this ...and i hope many more agree with this ...before download this app think about it,Price_Charges,Negative,None,missed_aspect,
+R051,ismein ismein Jo Saman dikhaya jata Hai vahi Saman nahin diya jata hai,Price_Charges,None,Negative,false_positive_aspect,0.5729
+R063,so good product i think hame ghar decoration ke liye ya chote baccho ke kapre ke liye yai ek aachaa option hai wo bhi lowest price mai🙏 Thank u meesho,Price_Charges,Positive,Negative,sentiment_mismatch,0.8332
+R075,1st order hai but discount nahi mila 1st order ka so,Price_Charges,Neutral,Negative,sentiment_mismatch,0.7239
+R080,product return krna bohot hi difficult hai... kbhi nyka se product ab nhi mangwaungi...,Price_Charges,None,Negative,false_positive_aspect,0.534
+R090,nykaa app bahut easy to use hai products ki variety achchi hai offers bhi milte rehte hai aur delivery experience bhi achha Raha makeup aur beauty shopping ke liye mujhe app kaafi useful laga,Price_Charges,Positive,None,missed_aspect,
+R092,thoda discount bhi dia karo bhai,Price_Charges,None,Negative,false_positive_aspect,0.7281
+R100,"sabhi online shopping aap se jiyada muze meesho par shopping karna pasnd he. ye sirf sasta nhi bharosemand bhi he, thank you meesho 🫶",Price_Charges,Positive,None,missed_aspect,
+R492,Ye china company hai Quality 3rd class hai Don't buy Lenskart Don't waste your Money,Price_Charges,None,Negative,false_positive_aspect,0.5771
+R502,kyunki kaha tha ki ek rupaye mein beauty product hai lekin vah rs 1 nahin jitna ka de raha hai aur bol raha tha ki rs 1,Price_Charges,Negative,None,missed_aspect,
+R517,Products are great but their delivery partners are scamming their customers. (Actually BEWAKOOF bana rahe hai). Their courier partners are printing fake invoices and charging for prepaid orders too. Please be careful guys. Check your packages and your payment info in the respective app before paying the courier guy.,Price_Charges,Negative,None,missed_aspect,
+R535,inki product magwaya and wo khrab aae ab mujhe sahi product chahye to inke customer care wale return daal de aap exchange daal de aap kar k refund process kar rahe he mujhe mera product chahye to ab wo ni mil sakta uske lie wo mujhe offer price wapas karege n fir se me purchase karu n usme ye he single product loge to 100 extra pay karo ya same price me chahye fir se offer me lo extra tshirt jo ki ni chahye mujhe mere 2 product inki galti se galat aae he 0 star. Ticket ID - 3424415,Price_Charges,None,Negative,false_positive_aspect,0.9654
+R537,messho bahut he aacha hai ye budgetly bhi hai,Price_Charges,Positive,Negative,sentiment_mismatch,0.6925
+R545,Bhut acha ap or or kapde bi ache aate h I love this AAP Myntra online shopping clothing are very good and quality is amezing Delevery bi bhuy hi fast hai es online apps par so yh apps bhut hi badiya h or sab es apps ko download kre or ghar bethe apni pasand ki har ek chiz ghar pe la sakte h Mynty apps par dast delivery bhi h or charge bhi bhut kam h Total m,Price_Charges,Positive,None,missed_aspect,
+R558,vary bad aap don't buy anything from this aap i ordered soo many things at a time they didn't give dot&key serum they just exchange with cheap adivasi oil when i show them they didn't give back my money also why they don't have open box delivery then,Price_Charges,None,Negative,false_positive_aspect,0.8539
+R578,mast app hai bohot discount milta hai 🫶🫶,Price_Charges,None,Negative,false_positive_aspect,0.8813
+R586,Sab bekar app hy bhut mehngy becta hy sb sy bekar in sab sy to messo hy best,Price_Charges,Negative,None,missed_aspect,
+R589,"Flipkart ekddam mast App hai. Aur Hm ghr Bethe Apni psnd aur branded item receive krte h. Aur bde bde marketing me bhi aise item ni mil pata. Aur price bhi achha h, Aur Kisi bhi trh ki koi sikayat ka mauka nhi h.",Price_Charges,Positive,Negative,sentiment_mismatch,0.8593
+R592,Vikrant Tiwari saman sab mil jata hai ghar baithe labhdayak hai ye app,Price_Charges,None,Negative,false_positive_aspect,0.9457
+R602,"amazon,ka dilevri or sama ka ka bahut achchha he dhnyavad ,, keshav rathod ,,",Price_Charges,None,Positive,false_positive_aspect,0.5699
+R613,bahut achha app Hai koi bhi cheej 50% off hai,Price_Charges,None,Negative,false_positive_aspect,0.3684
+R617,Esame saman wapasi ka sistam nahi he Saman lene ke bad mistek se dusra saman aa jay to wapas nhi karta,Price_Charges,None,Negative,false_positive_aspect,0.8932
+R623,Ye bahot acha aap hai par isme ak problem hai ye 200 se Kam ke saman ho to AK pis nhi dete 2 3 hote hai please is problem ko thik kijiye,Price_Charges,Negative,None,missed_aspect,
+R629,price to thik h par inki harkate sahi nhi h,Price_Charges,Neutral,Negative,sentiment_mismatch,0.965
+R007,150 ka hi order pr free delivery kr rakhi hai na chahte hue bhi 150 se uper ka order Krna padta hai,Offers_Discounts,None,Negative,false_positive_aspect,0.9291
+R009,bhim app se cashback dikhate ho. kitne takk ka bhi order krlo. koi Cash back nahi ata,Offers_Discounts,Negative,None,missed_aspect,
+R028,new number per order karna per sasta milega bad me mahenga milta hai,Offers_Discounts,None,Negative,false_positive_aspect,0.8089
+R044,your only ready to show off gifts for big order but your team didn't deliver that ... aap delivery nhi krte gifts ki agar payment zayada ho very bad totally disappointed for this ...and i hope many more agree with this ...before download this app think about it,Offers_Discounts,Negative,None,missed_aspect,
+R059,Khandwa me blinkit available hai par aa nhi raha fir kai ka app bakwaas,Offers_Discounts,Neutral,None,missed_aspect,
+R061,ye bahut jaldi aa jata hai bahut achcha hai,Offers_Discounts,Neutral,None,missed_aspect,
+R070,Bekar hai pahle price kam hota hai 2 din baad price badha dete hai,Offers_Discounts,None,Negative,false_positive_aspect,0.9088
+R093,good but ek gift aur dena chahiye.,Offers_Discounts,Negative,None,missed_aspect,
+R502,kyunki kaha tha ki ek rupaye mein beauty product hai lekin vah rs 1 nahin jitna ka de raha hai aur bol raha tha ki rs 1,Offers_Discounts,Negative,None,missed_aspect,
+R535,inki product magwaya and wo khrab aae ab mujhe sahi product chahye to inke customer care wale return daal de aap exchange daal de aap kar k refund process kar rahe he mujhe mera product chahye to ab wo ni mil sakta uske lie wo mujhe offer price wapas karege n fir se me purchase karu n usme ye he single product loge to 100 extra pay karo ya same price me chahye fir se offer me lo extra tshirt jo ki ni chahye mujhe mere 2 product inki galti se galat aae he 0 star. Ticket ID - 3424415,Offers_Discounts,None,Negative,false_positive_aspect,0.9624
+R541,sahi aap hai mast hai per free delivery 149 me deta hai 🥲 per,Offers_Discounts,None,Negative,false_positive_aspect,0.8269
+R558,vary bad aap don't buy anything from this aap i ordered soo many things at a time they didn't give dot&key serum they just exchange with cheap adivasi oil when i show them they didn't give back my money also why they don't have open box delivery then,Offers_Discounts,None,Negative,false_positive_aspect,0.4949
+R600,Yeh bohte hi bedya h isam casbak bhi milta h,Offers_Discounts,Positive,None,missed_aspect,
+R612,aapke dwara pahle bahut acche free baby gift aate the chai kaise bhi shopping karo ab pata nahin kyon a free baby gifts mein only marksheet dete Ho Jo bilkul Bhi Mujhe comfortable aur achcha nahin lagta Hai,Offers_Discounts,Negative,Positive,sentiment_mismatch,0.332
+R632,Muja mara refer and earn ka point nahi Mila pending ma ha,Offers_Discounts,Negative,None,missed_aspect,
+R004,good groceries app but kabhi kabhi kuch chiz Boht purane aati Hai,Product_Quality,Negative,Positive,sentiment_mismatch,0.4574
+R011,ye to achhi baat hai isme exact 10 mint k andar delevery ho jata hai but isme lagbhag sare product mehnge dete hai isliye mai ye jyada use nhi karti,Product_Quality,None,Negative,false_positive_aspect,0.4565
+R015,mujhe jattu ki delivery bahut acchi lagi but Kash jab to 99 ka hi mangva sakte yah jyada achcha tha please baat Ko samjho sudhare Main tabhi aapko 5 star De pata,Product_Quality,None,Positive,false_positive_aspect,0.9366
+R017,ye ek acha app h lekin ispr agr koi galt product akata h ya defective to duniya ki bahs krne ke bad bhi return nahi krte h isliye mujhe ye app jaldi delevery karne me acha h but coust bht h charges bht h,Product_Quality,None,Negative,false_positive_aspect,0.5619
+R019,sab se mast sb kuch mil jata h yrrrrrrrr,Product_Quality,None,Positive,false_positive_aspect,0.3694
+R020,kay sarra gotegaon me mile Sakta hai ye sab,Product_Quality,None,Positive,false_positive_aspect,0.6432
+R025,mere area me blinkit 4 din pahle hi start hua hai beshak products ki range bahut badi hai par handling fee lagana galat hai small city me Mera 1st impression 40/100 hai,Product_Quality,None,Negative,false_positive_aspect,0.5099
+R027,bakwas experience pure product nahi milte so please don't buy this app,Product_Quality,None,Negative,false_positive_aspect,0.9261
+R028,new number per order karna per sasta milega bad me mahenga milta hai,Product_Quality,None,Negative,false_positive_aspect,0.423
+R038,good 👍 har cheez miljaya hai yaha bas kade chodkar I like it,Product_Quality,None,Positive,false_positive_aspect,0.9098
+R050,Yeh galat hai agar kuch mangla hai to 349 ka mangao information together charges lega palehe 99 ka tha wahi better tha 99ka kar do vahap bas itna,Product_Quality,None,Negative,false_positive_aspect,0.8059
+R051,ismein ismein Jo Saman dikhaya jata Hai vahi Saman nahin diya jata hai,Product_Quality,None,Negative,false_positive_aspect,0.7777
+R053,Very good service...orders time pe mil jaate hai.bas packaging thoda improve ho sakta hai,Product_Quality,None,Positive,false_positive_aspect,0.4349
+R054,Raat ko jo bhi chiz mangani hoti h wo saari to out of stock rehati h. or jis brand ka koi item order karo or wo out of stock hota h to dusre brand ka same item bhej dete h jabki inko wo pehle hee out of stock show karna chahiye. or baad me refund bhi nhi dete h.,Product_Quality,None,Negative,false_positive_aspect,0.8561
+R061,ye bahut jaldi aa jata hai bahut achcha hai,Product_Quality,None,Positive,false_positive_aspect,0.9722
+R064,bhot gtiya Sanam beja h rsgula mangvaya tha bilkul khrab diye h,Product_Quality,Negative,None,missed_aspect,
+R072,kuch samj me nahi aata butt boht achaa h,Product_Quality,None,Negative,false_positive_aspect,0.328
+R073,nyka hamesha ache se product deliver krta h lekin ye fast express ke chakkar m packaging achi nh h open product deliver huye h product par taping kr di gyi h smjh hi nh aa rha use h open h kya h,Product_Quality,Neutral,Positive,sentiment_mismatch,0.8905
+R079,abhi to tik hai axa hai,Product_Quality,None,Positive,false_positive_aspect,0.8595
+R080,product return krna bohot hi difficult hai... kbhi nyka se product ab nhi mangwaungi...,Product_Quality,None,Negative,false_positive_aspect,0.9507
+R087,Meesho No more Providing Affordable Rate Product..iss Sasta Amazon and Flipkart par mil Raha hai.,Product_Quality,None,Negative,false_positive_aspect,0.3473
+R090,nykaa app bahut easy to use hai products ki variety achchi hai offers bhi milte rehte hai aur delivery experience bhi achha Raha makeup aur beauty shopping ke liye mujhe app kaafi useful laga,Product_Quality,None,Positive,false_positive_aspect,0.9863
+R091,"app accha hai , delevery time par aati hai , lekin Packaging Bahut he kharab hai matlab packaging hai he nahi seedha product Haath main thama dete hai koi packaging hoti he nahi",Product_Quality,None,Negative,false_positive_aspect,0.7603
+R097,itna products buy karne k baad bhi koi gift nehi🥲 baki all good👍,Product_Quality,None,Negative,false_positive_aspect,0.497
+R492,Ye china company hai Quality 3rd class hai Don't buy Lenskart Don't waste your Money,Product_Quality,Negative,None,missed_aspect,
+R493,galti se bhi is app se kuchh mat khareed lena Maine order kiya tha aur phone pay bhi kar diya tha aur ek ek din karke date aage badhaye Ja Rahe the FIR isliye maine cancel Kiya order aur mere paise bhi mujhe wapas nahin mile aur is app mein itna bekar hai ki ismein call karke kuchh poochh bhi nahin sakte kya hai kya nahin aur yah bhi hai ki agar aapko Koi product inhone bhej diya hai aur vah aapko pasand nahin Aaye to aap pasand nahin aaya to bhi aap use return kar hi nahin sakte,Product_Quality,None,Negative,false_positive_aspect,0.6929
+R502,kyunki kaha tha ki ek rupaye mein beauty product hai lekin vah rs 1 nahin jitna ka de raha hai aur bol raha tha ki rs 1,Product_Quality,None,Negative,false_positive_aspect,0.9105
+R505,product ache hai but 200 price hai to 300 le lete hai ye log or gift milega karke or add karne bolte hai or add karo to price uske actual price se jyada ho jata hai delivery charge hi 60 hai mehnge product pe thoda discount hona chahiye sirf likhne se nhi hota hai atleast expensive product per 30 rupees dilivery charge lena chahiye this is why iam disappointed 😞,Product_Quality,Positive,Negative,sentiment_mismatch,0.6968
+R509,mujhe bahut achha lga ajio,Product_Quality,None,Positive,false_positive_aspect,0.6685
+R511,ye daulut nhi ho rah hai,Product_Quality,None,Negative,false_positive_aspect,0.6209
+R512,"Worst experience ever. I have been a regular customer of Myntra, but a very big scam happened to me. I ordered a Levi's long pant and shirt on prepaid. The delivery agent did not call me, and I did not receive any email. But it is showing “delivered” in my account. I called customer care many times, but they only keep giving me new time and dates. Until today, I have not received my items. At least they should tell me which delivery office the parcel went to. This is a very big scam with me..",Product_Quality,None,Negative,false_positive_aspect,0.9415
+R513,bekar app ha ye time me order nahi a ate h isme,Product_Quality,None,Negative,false_positive_aspect,0.6952
+R517,Products are great but their delivery partners are scamming their customers. (Actually BEWAKOOF bana rahe hai). Their courier partners are printing fake invoices and charging for prepaid orders too. Please be careful guys. Check your packages and your payment info in the respective app before paying the courier guy.,Product_Quality,Positive,Negative,sentiment_mismatch,0.4954
+R522,Bahut aachha lagta hai hame,Product_Quality,None,Positive,false_positive_aspect,0.9162
+R525,Aapki Tshirt Mein 3XL ka size Kyon Nahin Aata ?,Product_Quality,None,Negative,false_positive_aspect,0.6475
+R527,"Overall quit ok app. 1. Has bugs - quite often they show large number of phones but with remark ""Currently Undeliverable at your location"" !!! this despite choosing ""Exclude out of stock"". irritating and frustrating. if you cannot deliver why are you showing it to me. for my general product info I have Google. When I come to you I want to know if can buy from you. And one off product is understandable. All products say the same. It's like telling me aapko nahi bechunga.",Product_Quality,None,Negative,false_positive_aspect,0.8508
+R537,messho bahut he aacha hai ye budgetly bhi hai,Product_Quality,None,Positive,false_positive_aspect,0.5919
+R539,Jesa naam wesa kaam Bewakoof hi bnarhe ye product rating ke time pe jb me rate krrha tha aap kuch bhi rate krro aap use change ni kr skte glti se agar aapne 5 star touch krliya then back ni kr skte aayega you already rated this product 🤣🤣🤣,Product_Quality,None,Negative,false_positive_aspect,0.8016
+R546,bekar h use kiya sanam late hai,Product_Quality,Negative,None,missed_aspect,
+R549,ge ghatiya app h koi bhi product ka pickup karne nhi aata. Or helpcenter se baat karte h to kahte hi ki pickup ho jayega,Product_Quality,None,Negative,false_positive_aspect,0.7945
+R551,bahut jada accha hai ye jaldi jao daunlod karo sb log,Product_Quality,None,Positive,false_positive_aspect,0.9683
+R552,ok ok ok but bhot mnange kapde hai or quantity kam,Product_Quality,None,Negative,false_positive_aspect,0.3561
+R558,vary bad aap don't buy anything from this aap i ordered soo many things at a time they didn't give dot&key serum they just exchange with cheap adivasi oil when i show them they didn't give back my money also why they don't have open box delivery then,Product_Quality,None,Negative,false_positive_aspect,0.7447
+R561,bahut acha app h yh me flipkart ka seller hu me pr day 150 saree sell krta hu mujhe bahut acha refresh mila customer ka vishwas apna bharosa,Product_Quality,None,Positive,false_positive_aspect,0.7401
+R565,Bhot hi acha app ha bhot interesting app ha humna isma food order kiya or humara food timing pa aa gya i love this aap,Product_Quality,None,Positive,false_positive_aspect,0.9099
+R572,bhot hi acha beauty products ke lie app he,Product_Quality,None,Positive,false_positive_aspect,0.9764
+R573,Yeah bahut achha hai Yeh bahut accha hai kuch bhi kharidi Ja sakti hai,Product_Quality,None,Positive,false_positive_aspect,0.9005
+R575,Cod ya pod na hone ke karan saman nahi kharid pa rahe he. Eliye 3 star.,Product_Quality,None,Negative,false_positive_aspect,0.7662
+R577,isme bolate Hain ki sab rs 5 mein aaega bahut badhiya. par yeto 400 se 500 rs me aa rha hai very very bad..,Product_Quality,None,Positive,false_positive_aspect,0.4854
+R579,bahut ganda service hai already mai period pain mai huu or maine icecream order ki thi inone wo bhi dilever nhi kiya very very bad behaviour,Product_Quality,None,Negative,false_positive_aspect,0.8164
+R580,Missing products lkin fund return nhe deta aap koe download nhi kre,Product_Quality,None,Negative,false_positive_aspect,0.6087
+R582,"The delivery is ok for me. It is my new experience for me. My first order was the product of sunscreen. Sunscreen is a good thing after a long time I am using this sunscreen. The way purple's instructions are awesome, very clear with the product. They watch the tracking and give information that the product is very respectful and kindly confirm the product is also the same as very 👍......... For me it is the right purchase app for me and my family. Thank you for your love and care.",Product_Quality,None,Positive,false_positive_aspect,0.98
+R589,"Flipkart ekddam mast App hai. Aur Hm ghr Bethe Apni psnd aur branded item receive krte h. Aur bde bde marketing me bhi aise item ni mil pata. Aur price bhi achha h, Aur Kisi bhi trh ki koi sikayat ka mauka nhi h.",Product_Quality,Positive,None,missed_aspect,
+R590,this is very durty app in the world and wast of time and mony koi bhi instol mat karna chiiii 😡,Product_Quality,None,Positive,false_positive_aspect,0.4364
+R592,Vikrant Tiwari saman sab mil jata hai ghar baithe labhdayak hai ye app,Product_Quality,None,Negative,false_positive_aspect,0.5599
+R593,ye bhout accha shopping app hh but isme humko ek doubt hh ke isme Jo makeup products hh wo branded nhi hh or kahi unko use karne ke baad wo skin ko harm na kar de ye dar lag reha hh lekin mera jo first oder tha wo kafi accha or price ke hishab se best tha quality bhi kafi accha tha toh mera experience accha tha snapdeal ke sath thanku snapdeal hume itne acche product itne kam price me dene ke liye without any delivery charge,Product_Quality,Neutral,Positive,sentiment_mismatch,0.8559
+R600,Yeh bohte hi bedya h isam casbak bhi milta h,Product_Quality,None,Negative,false_positive_aspect,0.588
+R603,yah app mein jo delivery rahata hai na vah 5 minut dikhate hain lekin 5 minut mein aate nahin Hai,Product_Quality,None,Negative,false_positive_aspect,0.7724
+R606,Bahut jada acha he very good 👌😊😊😊😊,Product_Quality,None,Positive,false_positive_aspect,0.9439
+R611,items kuch jada expensive hai agar quality ko dekha jae to .. sabhi products ki quality k hisab se price jada h,Product_Quality,None,Negative,false_positive_aspect,0.8576
+R612,aapke dwara pahle bahut acche free baby gift aate the chai kaise bhi shopping karo ab pata nahin kyon a free baby gifts mein only marksheet dete Ho Jo bilkul Bhi Mujhe comfortable aur achcha nahin lagta Hai,Product_Quality,None,Positive,false_positive_aspect,0.67
+R617,Esame saman wapasi ka sistam nahi he Saman lene ke bad mistek se dusra saman aa jay to wapas nhi karta,Product_Quality,None,Negative,false_positive_aspect,0.8597
+R625,Yah bahut real aur sahi hai iska istemal jarur,Product_Quality,None,Positive,false_positive_aspect,0.621
+R631,Meshoo ek achchi app h but isme rojana 8 PM pe ek sell chalti h 9 rupees vo fake order hi nhi hota or home delivery nhi hoti 3 km dur lene jana padta h products ko kuch bhi kar lo 9 rupèes sell me order nhi hoga,Product_Quality,None,Negative,false_positive_aspect,0.5384
+R638,badiya hai meesho budget friendly products lekar aata hai middle class family ke liye,Product_Quality,None,Positive,false_positive_aspect,0.978
+R019,sab se mast sb kuch mil jata h yrrrrrrrr,Availability,Positive,None,missed_aspect,
+R020,kay sarra gotegaon me mile Sakta hai ye sab,Availability,Neutral,None,missed_aspect,
+R038,good 👍 har cheez miljaya hai yaha bas kade chodkar I like it,Availability,Negative,None,missed_aspect,
+R045,yeha per subi chije mileti he magre kuch bedi chije nhi milti,Availability,Negative,None,missed_aspect,
+R054,Raat ko jo bhi chiz mangani hoti h wo saari to out of stock rehati h. or jis brand ka koi item order karo or wo out of stock hota h to dusre brand ka same item bhej dete h jabki inko wo pehle hee out of stock show karna chahiye. or baad me refund bhi nhi dete h.,Availability,Negative,None,missed_aspect,
+R087,Meesho No more Providing Affordable Rate Product..iss Sasta Amazon and Flipkart par mil Raha hai.,Availability,None,Negative,false_positive_aspect,0.5093
+R090,nykaa app bahut easy to use hai products ki variety achchi hai offers bhi milte rehte hai aur delivery experience bhi achha Raha makeup aur beauty shopping ke liye mujhe app kaafi useful laga,Availability,Positive,None,missed_aspect,
+R096,Sold out jiyada hota ha,Availability,Negative,None,missed_aspect,
+R524,yah location nahin batata gaon Mein 🥲,Availability,None,Negative,false_positive_aspect,0.9546
+R525,Aapki Tshirt Mein 3XL ka size Kyon Nahin Aata ?,Availability,Neutral,None,missed_aspect,
+R527,"Overall quit ok app. 1. Has bugs - quite often they show large number of phones but with remark ""Currently Undeliverable at your location"" !!! this despite choosing ""Exclude out of stock"". irritating and frustrating. if you cannot deliver why are you showing it to me. for my general product info I have Google. When I come to you I want to know if can buy from you. And one off product is understandable. All products say the same. It's like telling me aapko nahi bechunga.",Availability,Negative,None,missed_aspect,
+R532,freebie item all time *out of stock* ki wajah se proceed nhi ho raha hai .....bad experience...waste of time ...Nykaa app always best,Availability,Negative,None,missed_aspect,
+R573,Yeah bahut achha hai Yeh bahut accha hai kuch bhi kharidi Ja sakti hai,Availability,Positive,None,missed_aspect,
+R574,"Lajavab aap,ham is per her prkar ki vastue karhid sakte hai",Availability,Positive,None,missed_aspect,
+R585,Baki sab thik hai pr CES on delivery available nhi hoti hmare yaha please isme sudhar keo,Availability,None,Negative,false_positive_aspect,0.4979
+R635,Open hi nhi ho rha he bar bar location mang rha he or loketion pr ruka hua he,Availability,None,Negative,false_positive_aspect,0.8091
+R017,ye ek acha app h lekin ispr agr koi galt product akata h ya defective to duniya ki bahs krne ke bad bhi return nahi krte h isliye mujhe ye app jaldi delevery karne me acha h but coust bht h charges bht h,Wrong_Missing_Item,Negative,None,missed_aspect,
+R021,nykaa app se wrong expiry date and open product deliver hone par aap complaint kijiye to unexpected response de ge aur product ki koi responsibility nhi le ge . koi product to inke real cost se jyada cost k hote hain .,Wrong_Missing_Item,None,Negative,false_positive_aspect,0.8257
+R027,bakwas experience pure product nahi milte so please don't buy this app,Wrong_Missing_Item,Negative,None,missed_aspect,
+R044,your only ready to show off gifts for big order but your team didn't deliver that ... aap delivery nhi krte gifts ki agar payment zayada ho very bad totally disappointed for this ...and i hope many more agree with this ...before download this app think about it,Wrong_Missing_Item,Negative,None,missed_aspect,
+R047,jo magaya gya wo nhi tha,Wrong_Missing_Item,Negative,None,missed_aspect,
+R051,ismein ismein Jo Saman dikhaya jata Hai vahi Saman nahin diya jata hai,Wrong_Missing_Item,Negative,None,missed_aspect,
+R056,kuch delivery person bhot bekar h pura saman nahi dete pr payment Puri lete H .upar nahi aate niche hi bulate H. bolte h company Ne Mana Kiya H...👎,Wrong_Missing_Item,Negative,None,missed_aspect,
+R064,bhot gtiya Sanam beja h rsgula mangvaya tha bilkul khrab diye h,Wrong_Missing_Item,Neutral,None,missed_aspect,
+R069,Mera prodect nhi aa raha hh,Wrong_Missing_Item,Negative,None,missed_aspect,
+R076,order cancel karne ka koi option hi nahi hai...agar bache ne galti se order Kiya to ky karna hai .vo agar assistant se pucho to vo bolte ham ham apki isme koi help nahi kar sakte...ky baat hue bhai...very very despointed,Wrong_Missing_Item,None,Negative,false_positive_aspect,0.501
+R502,kyunki kaha tha ki ek rupaye mein beauty product hai lekin vah rs 1 nahin jitna ka de raha hai aur bol raha tha ki rs 1,Wrong_Missing_Item,None,Negative,false_positive_aspect,0.7607
+R543,flip kart band hone wala hain kya customer care number bhi nhi or searching se camra bhi gaayab hain,Wrong_Missing_Item,None,Negative,false_positive_aspect,0.8254
+R558,vary bad aap don't buy anything from this aap i ordered soo many things at a time they didn't give dot&key serum they just exchange with cheap adivasi oil when i show them they didn't give back my money also why they don't have open box delivery then,Wrong_Missing_Item,Negative,None,missed_aspect,
+R575,Cod ya pod na hone ke karan saman nahi kharid pa rahe he. Eliye 3 star.,Wrong_Missing_Item,None,Negative,false_positive_aspect,0.5141
+R579,bahut ganda service hai already mai period pain mai huu or maine icecream order ki thi inone wo bhi dilever nhi kiya very very bad behaviour,Wrong_Missing_Item,None,Negative,false_positive_aspect,0.8662
+R580,Missing products lkin fund return nhe deta aap koe download nhi kre,Wrong_Missing_Item,Negative,None,missed_aspect,
+R594,some products may be jesa dikhta he vesa bilkul ni hota he copy pis or alg colour k parcel received hote he,Wrong_Missing_Item,None,Negative,false_positive_aspect,0.4906
+R614,mene 1product purchase Kiya but usme cancel dikha rha tha or vo delever ho gya or febric bhot bekar nikla mere pesse waist ho kue ki usme return ka koi operation nhi aaya mene complaint bhi ki but kn hua 😐😐,Wrong_Missing_Item,None,Negative,false_positive_aspect,0.8814
+R622,main apna pura address daal rha hun fr bhi bar bar keh rha hai ki complete address daalo....issee fix kro,Wrong_Missing_Item,None,Negative,false_positive_aspect,0.5222
+R009,bhim app se cashback dikhate ho. kitne takk ka bhi order krlo. koi Cash back nahi ata,Refund_Return,None,Negative,false_positive_aspect,0.9573
+R014,Mera cash on delivery Kam nahin kar raha hai ismein,Refund_Return,None,Negative,false_positive_aspect,0.9497
+R024,aapke delivery partners ke paas khule paise nhi hote customer bhi kb tk khule paise dega how we arrange,Refund_Return,None,Negative,false_positive_aspect,0.5069
+R034,"Card payment discount mila, but cash on discount mila nahi",Refund_Return,None,Negative,false_positive_aspect,0.7078
+R055,Phone PE se blinkit money me paise bhej diye phir bhi order nahi ho raha hai.,Refund_Return,None,Negative,false_positive_aspect,0.9517
+R069,Mera prodect nhi aa raha hh,Refund_Return,None,Negative,false_positive_aspect,0.6579
+R084,handline charge lete hai btw zepto se kam,Refund_Return,None,Negative,false_positive_aspect,0.6862
+R489,ab uninstall kr rhi hun myntra credit ka limit lga diya hai,Refund_Return,None,Negative,false_positive_aspect,0.9261
+R493,galti se bhi is app se kuchh mat khareed lena Maine order kiya tha aur phone pay bhi kar diya tha aur ek ek din karke date aage badhaye Ja Rahe the FIR isliye maine cancel Kiya order aur mere paise bhi mujhe wapas nahin mile aur is app mein itna bekar hai ki ismein call karke kuchh poochh bhi nahin sakte kya hai kya nahin aur yah bhi hai ki agar aapko Koi product inhone bhej diya hai aur vah aapko pasand nahin Aaye to aap pasand nahin aaya to bhi aap use return kar hi nahin sakte,Refund_Return,Negative,None,missed_aspect,
+R536,Snapdeal app mein my rating change karne Ko nahin milta Hai,Refund_Return,None,Negative,false_positive_aspect,0.4898
+R542,"very disappointed. pehle bolte hai ki free gifts bhi denge aur phir order confirm hone k baad, they cancel out the free gifts",Refund_Return,None,Negative,false_positive_aspect,0.6856
+R560,shopsy bahut achcha app hai lekin usme cash on delivery ki suvidha ko band kar diya hai jo bilkul bhi sahi nahi hai please cash on delivery ki suvidha ko fir se chalu kare jisse Paytm ya anya pement Wale app use karne wale log bhi apna order kar sake please 🥺🥺🥺,Refund_Return,None,Negative,false_positive_aspect,0.785
+R605,Sabse accha baat hai aap achche karte hain kuchh bhi poochhne per jawab Sahi baki saman kabhi kabhi no problem return,Refund_Return,None,Negative,false_positive_aspect,0.3997
+R628,app is good but.... meine galti se return request dal dii...and meine bahot try Kiya lekin vo return request cancel nahi ho rahi..or koi option bhi nahi mil rhaa...,Refund_Return,None,Negative,false_positive_aspect,0.97
+R631,Meshoo ek achchi app h but isme rojana 8 PM pe ek sell chalti h 9 rupees vo fake order hi nhi hota or home delivery nhi hoti 3 km dur lene jana padta h products ko kuch bhi kar lo 9 rupèes sell me order nhi hoga,Refund_Return,None,Negative,false_positive_aspect,0.4953
+R632,Muja mara refer and earn ka point nahi Mila pending ma ha,Refund_Return,None,Negative,false_positive_aspect,0.884
+R009,bhim app se cashback dikhate ho. kitne takk ka bhi order krlo. koi Cash back nahi ata,Payment_Wallet,Neutral,Negative,sentiment_mismatch,0.8178
+R034,"Card payment discount mila, but cash on discount mila nahi",Payment_Wallet,None,Negative,false_positive_aspect,0.4165
+R046,Koi discount payment mein bhi karo,Payment_Wallet,None,Negative,false_positive_aspect,0.3909
+R049,abhi tak to meesho theek tha lekin ab bahut kharab ho chuka hai maine abhi haldi order kiya tha jiska online payment bhi kar diya lekin status mein dikh nahin raha hai ki maine haldi powder order Kiya Hai,Payment_Wallet,None,Negative,false_positive_aspect,0.8947
+R055,Phone PE se blinkit money me paise bhej diye phir bhi order nahi ho raha hai.,Payment_Wallet,None,Negative,false_positive_aspect,0.607
+R056,kuch delivery person bhot bekar h pura saman nahi dete pr payment Puri lete H .upar nahi aate niche hi bulate H. bolte h company Ne Mana Kiya H...👎,Payment_Wallet,None,Negative,false_positive_aspect,0.9595
+R069,Mera prodect nhi aa raha hh,Payment_Wallet,None,Negative,false_positive_aspect,0.4979
+R075,1st order hai but discount nahi mila 1st order ka so,Payment_Wallet,Neutral,None,missed_aspect,
+R489,ab uninstall kr rhi hun myntra credit ka limit lga diya hai,Payment_Wallet,Negative,None,missed_aspect,
+R491,login nhi ho raha hai jald theek kare,Payment_Wallet,None,Negative,false_positive_aspect,0.5752
+R502,kyunki kaha tha ki ek rupaye mein beauty product hai lekin vah rs 1 nahin jitna ka de raha hai aur bol raha tha ki rs 1,Payment_Wallet,None,Negative,false_positive_aspect,0.6429
+R517,Products are great but their delivery partners are scamming their customers. (Actually BEWAKOOF bana rahe hai). Their courier partners are printing fake invoices and charging for prepaid orders too. Please be careful guys. Check your packages and your payment info in the respective app before paying the courier guy.,Payment_Wallet,None,Negative,false_positive_aspect,0.52
+R526,Mera order out of delivery area bta rha h refund b nhi de rhe h . please give my money or order . costumer care service is not good. second time order h Mera. address b change nhi kr rhe. ager area m delivered nhi tha to pahle hi accept nhi krna tha. mene online payment b kr diya . kuch to response Dena chahiye atleast na hi msg kr skte ho AP na hi cl kr skte ho . na hi apko koi cl aata h. product nhi mil rha to atleast cancel to krdo kuch b nhi,Payment_Wallet,None,Negative,false_positive_aspect,0.9608
+R531,ghatiya delivery nhi karni customer care number nhi h kya h ye bakwas,Payment_Wallet,None,Negative,false_positive_aspect,0.5339
+R534,bekar App hai mera account black kar diya hai mere ballet me 200 rupaye the best hotel gaya hai is liye ise mat Download karo,Payment_Wallet,Negative,None,missed_aspect,
+R544,muze emi option chahiye tha wo nahi mila,Payment_Wallet,Negative,None,missed_aspect,
+R562,bhai flipkart par oder ka opsan soh kar raha hai par oder par klik Kane par oder nahi dhekh raha hai kyu bhai,Payment_Wallet,None,Negative,false_positive_aspect,0.6093
+R575,Cod ya pod na hone ke karan saman nahi kharid pa rahe he. Eliye 3 star.,Payment_Wallet,Negative,None,missed_aspect,
+R585,Baki sab thik hai pr CES on delivery available nhi hoti hmare yaha please isme sudhar keo,Payment_Wallet,Negative,None,missed_aspect,
+R617,Esame saman wapasi ka sistam nahi he Saman lene ke bad mistek se dusra saman aa jay to wapas nhi karta,Payment_Wallet,None,Negative,false_positive_aspect,0.6946
+R634,product to ache milte hai lekin online payment hi hota hai n ki cash on delivery 🚚 😔😔😢,Payment_Wallet,Negative,None,missed_aspect,
+R013,nykaa par bohat hi scam ho ra hai or real product nihi deh ra hai....main oder kiya tha or mujhe fake product diya tha or return bhi nihi lee ra hai..mat koi oder kariya nihi to apka sath bhi scam hoga ek number ka faltu hai nykka,Customer_Support,None,Negative,false_positive_aspect,0.7
+R017,ye ek acha app h lekin ispr agr koi galt product akata h ya defective to duniya ki bahs krne ke bad bhi return nahi krte h isliye mujhe ye app jaldi delevery karne me acha h but coust bht h charges bht h,Customer_Support,Negative,None,missed_aspect,
+R024,aapke delivery partners ke paas khule paise nhi hote customer bhi kb tk khule paise dega how we arrange,Customer_Support,None,Negative,false_positive_aspect,0.9675
+R032,Mera experience bhut hi bekar tha nayka se .. nayka me jo bi office mentioned hue mene vo applied kiye fir bi vo offer muje ni mili or delivery bi time par ni ki gyi muje khud paket lene blue dard ke office jna padha or inke offer sb fake hai 👎👎👎,Customer_Support,None,Negative,false_positive_aspect,0.7075
+R033,pathetic application ek order ko 15 -15 din rok ke rakhte hai na delivery karte hai na reject karte hai bus customer ko pareshan karte hai pathetic never shop with meesho,Customer_Support,None,Negative,false_positive_aspect,0.8972
+R067,Mera account apne aap q udd jara hai this is so frustrating even after paying u ppl showing notification of paylater again again so much phones !!! wt is this behaviour now I'm not able to use app why??,Customer_Support,Negative,None,missed_aspect,
+R490,Purple ek bad bekar aap h es se mene 5 bar order kiya h 7000 h pr ek bar bhi delivery nhi huei h order ki har bar undelivered hi hota h jb delivery nhi krni hoti h to order hi q lete h kuch kre order lete h to deliver bhi kiya kre es se castomer pareshan hote h,Customer_Support,None,Negative,false_positive_aspect,0.7012
+R498,Meesho abhi tk to thik tha but ab ap order company se hi cancel and return kr dete he mere order delivered nhi kr rhe ho kya vajh he or bhut dino tk panding me ho jate he plz btaiye,Customer_Support,None,Negative,false_positive_aspect,0.6362
+R512,"Worst experience ever. I have been a regular customer of Myntra, but a very big scam happened to me. I ordered a Levi's long pant and shirt on prepaid. The delivery agent did not call me, and I did not receive any email. But it is showing “delivered” in my account. I called customer care many times, but they only keep giving me new time and dates. Until today, I have not received my items. At least they should tell me which delivery office the parcel went to. This is a very big scam with me..",Customer_Support,None,Negative,false_positive_aspect,0.9334
+R520,very Bad service Big basket order mat karna is aap sa mere Sath dhokha dhadi Hui Hai Maine order kara tha order mein Koi Mila nahin aur delivery boy aaya tha usne order confirm karke store per wapas chale gaya order mein Ko Mila nahin Hai isliye koi bhi order mat kariye is app se,Customer_Support,None,Negative,false_positive_aspect,0.8047
+R535,inki product magwaya and wo khrab aae ab mujhe sahi product chahye to inke customer care wale return daal de aap exchange daal de aap kar k refund process kar rahe he mujhe mera product chahye to ab wo ni mil sakta uske lie wo mujhe offer price wapas karege n fir se me purchase karu n usme ye he single product loge to 100 extra pay karo ya same price me chahye fir se offer me lo extra tshirt jo ki ni chahye mujhe mere 2 product inki galti se galat aae he 0 star. Ticket ID - 3424415,Customer_Support,None,Negative,false_positive_aspect,0.969
+R579,bahut ganda service hai already mai period pain mai huu or maine icecream order ki thi inone wo bhi dilever nhi kiya very very bad behaviour,Customer_Support,None,Negative,false_positive_aspect,0.622
+R595,Bahut achcha app hai Lekin ismein Hindi language nahin hai kyunki aajkal sabhi app mein Hindi language Hoti hai customer ko saman Lene mein aasani aapko is aur Dhyan Dena chahie,Customer_Support,None,Negative,false_positive_aspect,0.8387
+R604,"Worst delivery experience! 😡 Order ko baar-baar self-pickup dikha diya, jabki maine kabhi self-pickup nahi kaha. Multiple times customer care se contact kiya, complaint bhi ki, phir bhi delivery nahi hui. Har baar bas 48–72 hours wait karne ko bol rahe hain. Purplle aur courier partner ki coordination bahut poor hai. Very disappointing!",Customer_Support,None,Negative,false_positive_aspect,0.9691
+R614,mene 1product purchase Kiya but usme cancel dikha rha tha or vo delever ho gya or febric bhot bekar nikla mere pesse waist ho kue ki usme return ka koi operation nhi aaya mene complaint bhi ki but kn hua 😐😐,Customer_Support,None,Negative,false_positive_aspect,0.8841
+R615,achcha nahin Hai call nahin lagta,Customer_Support,Negative,None,missed_aspect,
+R631,Meshoo ek achchi app h but isme rojana 8 PM pe ek sell chalti h 9 rupees vo fake order hi nhi hota or home delivery nhi hoti 3 km dur lene jana padta h products ko kuch bhi kar lo 9 rupèes sell me order nhi hoga,Customer_Support,None,Negative,false_positive_aspect,0.5133
+R002,dilivery prosess bahut kharab hai,App_Experience,None,Negative,false_positive_aspect,0.8054
+R003,ye bahut kharab app hai,App_Experience,Negative,None,missed_aspect,
+R004,good groceries app but kabhi kabhi kuch chiz Boht purane aati Hai,App_Experience,Positive,None,missed_aspect,
+R006,50 rs off dikha k diya nahi,App_Experience,Negative,None,missed_aspect,
+R008,Bahut hi acha app he,App_Experience,Positive,None,missed_aspect,
+R009,bhim app se cashback dikhate ho. kitne takk ka bhi order krlo. koi Cash back nahi ata,App_Experience,None,Negative,false_positive_aspect,0.798
+R012,yah app shoping ke liye bahut achha hai📱,App_Experience,None,Positive,false_positive_aspect,0.7648
+R013,nykaa par bohat hi scam ho ra hai or real product nihi deh ra hai....main oder kiya tha or mujhe fake product diya tha or return bhi nihi lee ra hai..mat koi oder kariya nihi to apka sath bhi scam hoga ek number ka faltu hai nykka,App_Experience,Negative,None,missed_aspect,
+R027,bakwas experience pure product nahi milte so please don't buy this app,App_Experience,None,Negative,false_positive_aspect,0.6476
+R029,nice game ke game bahut achcha hai sabhi download Karen,App_Experience,Positive,None,missed_aspect,
+R031,sahi hai pahli bar ke liye,App_Experience,Positive,None,missed_aspect,
+R032,Mera experience bhut hi bekar tha nayka se .. nayka me jo bi office mentioned hue mene vo applied kiye fir bi vo offer muje ni mili or delivery bi time par ni ki gyi muje khud paket lene blue dard ke office jna padha or inke offer sb fake hai 👎👎👎,App_Experience,Negative,None,missed_aspect,
+R033,pathetic application ek order ko 15 -15 din rok ke rakhte hai na delivery karte hai na reject karte hai bus customer ko pareshan karte hai pathetic never shop with meesho,App_Experience,Negative,None,missed_aspect,
+R037,This app is good but Bene order jis date par mangaya us date pe kya nahi aya why ? very disappointed 👎😡,App_Experience,Positive,None,missed_aspect,
+R042,kripya karke mere ko offer diya karo,App_Experience,None,Negative,false_positive_aspect,0.6428
+R049,abhi tak to meesho theek tha lekin ab bahut kharab ho chuka hai maine abhi haldi order kiya tha jiska online payment bhi kar diya lekin status mein dikh nahin raha hai ki maine haldi powder order Kiya Hai,App_Experience,Negative,None,missed_aspect,
+R052,order baar-baar cancel hote hain aur book nahin Ho paate,App_Experience,Negative,None,missed_aspect,
+R058,main 4saal sa kriho yaha sa grocery shopping or acha experience rahe haa mere abtk,App_Experience,Positive,None,missed_aspect,
+R064,bhot gtiya Sanam beja h rsgula mangvaya tha bilkul khrab diye h,App_Experience,Negative,None,missed_aspect,
+R065,itna achcha bhi nahin Hai,App_Experience,Neutral,None,missed_aspect,
+R071,"bekar hai, sab kuch out of stock rehta hai.",App_Experience,Negative,None,missed_aspect,
+R072,kuch samj me nahi aata butt boht achaa h,App_Experience,Negative,None,missed_aspect,
+R074,"- Hindi me accha lagega: Bahut acchi app hai. Olay cream original mili, ghar pe cash de diya. Delivery fast thi. Thank you Nykaa!",App_Experience,Positive,None,missed_aspect,
+R079,abhi to tik hai axa hai,App_Experience,Neutral,None,missed_aspect,
+R091,"app accha hai , delevery time par aati hai , lekin Packaging Bahut he kharab hai matlab packaging hai he nahi seedha product Haath main thama dete hai koi packaging hoti he nahi",App_Experience,Positive,None,missed_aspect,
+R094,bahut mast app hi sir,App_Experience,Positive,None,missed_aspect,
+R098,Misso app kharab product bhejta hai,App_Experience,None,Negative,false_positive_aspect,0.8286
+R493,galti se bhi is app se kuchh mat khareed lena Maine order kiya tha aur phone pay bhi kar diya tha aur ek ek din karke date aage badhaye Ja Rahe the FIR isliye maine cancel Kiya order aur mere paise bhi mujhe wapas nahin mile aur is app mein itna bekar hai ki ismein call karke kuchh poochh bhi nahin sakte kya hai kya nahin aur yah bhi hai ki agar aapko Koi product inhone bhej diya hai aur vah aapko pasand nahin Aaye to aap pasand nahin aaya to bhi aap use return kar hi nahin sakte,App_Experience,None,Negative,false_positive_aspect,0.8664
+R506,ok ok hai matlab bahut bekar majak kar raha hubadhiya nahi hai,App_Experience,None,Negative,false_positive_aspect,0.649
+R511,ye daulut nhi ho rah hai,App_Experience,Negative,None,missed_aspect,
+R513,bekar app ha ye time me order nahi a ate h isme,App_Experience,None,Negative,false_positive_aspect,0.5751
+R516,meesho pe kuch order karne jao to login karne batara bar bar so koi help karo is problem ko solve karne me,App_Experience,Negative,None,missed_aspect,
+R523,bhot hi bekar service hai koi chat support nahi ekdam bakwass service,App_Experience,None,Negative,false_positive_aspect,0.7561
+R527,"Overall quit ok app. 1. Has bugs - quite often they show large number of phones but with remark ""Currently Undeliverable at your location"" !!! this despite choosing ""Exclude out of stock"". irritating and frustrating. if you cannot deliver why are you showing it to me. for my general product info I have Google. When I come to you I want to know if can buy from you. And one off product is understandable. All products say the same. It's like telling me aapko nahi bechunga.",App_Experience,Negative,None,missed_aspect,
+R531,ghatiya delivery nhi karni customer care number nhi h kya h ye bakwas,App_Experience,None,Negative,false_positive_aspect,0.5302
+R534,bekar App hai mera account black kar diya hai mere ballet me 200 rupaye the best hotel gaya hai is liye ise mat Download karo,App_Experience,None,Negative,false_positive_aspect,0.8291
+R539,Jesa naam wesa kaam Bewakoof hi bnarhe ye product rating ke time pe jb me rate krrha tha aap kuch bhi rate krro aap use change ni kr skte glti se agar aapne 5 star touch krliya then back ni kr skte aayega you already rated this product 🤣🤣🤣,App_Experience,Negative,None,missed_aspect,
+R540,"Good app hai but late se khulta hai, thanks",App_Experience,Negative,None,missed_aspect,
+R544,muze emi option chahiye tha wo nahi mila,App_Experience,None,Negative,false_positive_aspect,0.9406
+R546,bekar h use kiya sanam late hai,App_Experience,None,Negative,false_positive_aspect,0.8415
+R549,ge ghatiya app h koi bhi product ka pickup karne nhi aata. Or helpcenter se baat karte h to kahte hi ki pickup ho jayega,App_Experience,None,Negative,false_positive_aspect,0.8295
+R556,ha h to thik thak par ye kabhi kabhi dhoka bhi kar deta h messo,App_Experience,None,Negative,false_positive_aspect,0.6222
+R564,Amazon per 100 rupaye ki Sadi humko Amazon wale bheji jab ki uski kimat jabki uski sari return ki hui hai aur vah sari fati Hui bhi thi wapas ki aur uske paise abhi tak Dale nahin hai 15 din hone Ko aaye Paisa abhi tak Dale nahin hai account mein customer care per humko alag alag vidhayak Di jaati hai kya ham aapke paise a jaenge Tera 14 din mein lekin aate nahin hai customer care se hum jab bhi baat karta hai kya ham aapka saman bhej denge aapke saman nahin aate Hain kyunki yah log hamare sath,App_Experience,None,Negative,false_positive_aspect,0.623
+R565,Bhot hi acha app ha bhot interesting app ha humna isma food order kiya or humara food timing pa aa gya i love this aap,App_Experience,None,Positive,false_positive_aspect,0.5949
+R568,dress ka ordar le liya or size ka pucha hi nhi,App_Experience,Negative,None,missed_aspect,
+R586,Sab bekar app hy bhut mehngy becta hy sb sy bekar in sab sy to messo hy best,App_Experience,None,Negative,false_positive_aspect,0.7004
+R589,"Flipkart ekddam mast App hai. Aur Hm ghr Bethe Apni psnd aur branded item receive krte h. Aur bde bde marketing me bhi aise item ni mil pata. Aur price bhi achha h, Aur Kisi bhi trh ki koi sikayat ka mauka nhi h.",App_Experience,Positive,None,missed_aspect,
+R591,ye bohut acha app hai,App_Experience,Positive,None,missed_aspect,
+R595,Bahut achcha app hai Lekin ismein Hindi language nahin hai kyunki aajkal sabhi app mein Hindi language Hoti hai customer ko saman Lene mein aasani aapko is aur Dhyan Dena chahie,App_Experience,Neutral,None,missed_aspect,
+R596,dilevery boy mere 300 rupy kha gya,App_Experience,None,Negative,false_positive_aspect,0.5921
+R603,yah app mein jo delivery rahata hai na vah 5 minut dikhate hain lekin 5 minut mein aate nahin Hai,App_Experience,None,Negative,false_positive_aspect,0.5682
+R604,"Worst delivery experience! 😡 Order ko baar-baar self-pickup dikha diya, jabki maine kabhi self-pickup nahi kaha. Multiple times customer care se contact kiya, complaint bhi ki, phir bhi delivery nahi hui. Har baar bas 48–72 hours wait karne ko bol rahe hain. Purplle aur courier partner ki coordination bahut poor hai. Very disappointing!",App_Experience,Negative,None,missed_aspect,
+R607,this app not achcha hai ye app support nhi karta hai es app me contact number de jis Se support kar sake abi tak order nhi aaya hai tarikh per tarikh bad jati hai or nahi support milta hai,App_Experience,Negative,None,missed_aspect,
+R615,achcha nahin Hai call nahin lagta,App_Experience,None,Negative,false_positive_aspect,0.7392
+R616,Ye App bahut acha he soping ke liye thanks so much,App_Experience,None,Positive,false_positive_aspect,0.6916
+R619,maine app ko downloding kar diya hai aur sab kaam kar diya hai dosto app bhi kal lonive aap,App_Experience,Positive,Negative,sentiment_mismatch,0.8016
+R626,Ye app hamne download kiya hai but is app me photo jldi dikha hi nhi rha hai ham ise shopping kaise krenge aur delivery bhut slow hai hamne 26 july ku order kiya delivery time 6 August ko hai iski delivery bhut hi slow hai aur isme jada jada product kharab aa rhe hai kuch hi product shi aa rhe hai,App_Experience,Negative,None,missed_aspect,
+R628,app is good but.... meine galti se return request dal dii...and meine bahot try Kiya lekin vo return request cancel nahi ho rahi..or koi option bhi nahi mil rhaa...,App_Experience,Negative,None,missed_aspect,
+R016,bahut achcha hai meesho bahut acche se product aate Hain acche se,Packaging,Positive,None,missed_aspect,
+R021,nykaa app se wrong expiry date and open product deliver hone par aap complaint kijiye to unexpected response de ge aur product ki koi responsibility nhi le ge . koi product to inke real cost se jyada cost k hote hain .,Packaging,Negative,None,missed_aspect,
+R032,Mera experience bhut hi bekar tha nayka se .. nayka me jo bi office mentioned hue mene vo applied kiye fir bi vo offer muje ni mili or delivery bi time par ni ki gyi muje khud paket lene blue dard ke office jna padha or inke offer sb fake hai 👎👎👎,Packaging,Negative,None,missed_aspect,
+R073,nyka hamesha ache se product deliver krta h lekin ye fast express ke chakkar m packaging achi nh h open product deliver huye h product par taping kr di gyi h smjh hi nh aa rha use h open h kya h,Packaging,Negative,Positive,sentiment_mismatch,0.8659
+R507,packing acchi thi product bhi acche Hain but ek problem hai delivery ki delivery wale Ne mujhe 11:00 call karke 2:00 aaya dene,Packaging,Positive,None,missed_aspect,
+R002,dilivery prosess bahut kharab hai,Overall,None,Negative,false_positive_aspect,0.6887
+R004,good groceries app but kabhi kabhi kuch chiz Boht purane aati Hai,Overall,Neutral,Positive,sentiment_mismatch,0.9829
+R007,150 ka hi order pr free delivery kr rakhi hai na chahte hue bhi 150 se uper ka order Krna padta hai,Overall,None,Negative,false_positive_aspect,0.6618
+R009,bhim app se cashback dikhate ho. kitne takk ka bhi order krlo. koi Cash back nahi ata,Overall,None,Negative,false_positive_aspect,0.7166
+R011,ye to achhi baat hai isme exact 10 mint k andar delevery ho jata hai but isme lagbhag sare product mehnge dete hai isliye mai ye jyada use nhi karti,Overall,None,Positive,false_positive_aspect,0.849
+R015,mujhe jattu ki delivery bahut acchi lagi but Kash jab to 99 ka hi mangva sakte yah jyada achcha tha please baat Ko samjho sudhare Main tabhi aapko 5 star De pata,Overall,None,Positive,false_positive_aspect,0.9853
+R016,bahut achcha hai meesho bahut acche se product aate Hain acche se,Overall,None,Positive,false_positive_aspect,0.9803
+R017,ye ek acha app h lekin ispr agr koi galt product akata h ya defective to duniya ki bahs krne ke bad bhi return nahi krte h isliye mujhe ye app jaldi delevery karne me acha h but coust bht h charges bht h,Overall,None,Positive,false_positive_aspect,0.829
+R020,kay sarra gotegaon me mile Sakta hai ye sab,Overall,None,Positive,false_positive_aspect,0.9783
+R021,nykaa app se wrong expiry date and open product deliver hone par aap complaint kijiye to unexpected response de ge aur product ki koi responsibility nhi le ge . koi product to inke real cost se jyada cost k hote hain .,Overall,None,Negative,false_positive_aspect,0.6381
+R023,delivery bahut late karte ho bus,Overall,None,Negative,false_positive_aspect,0.7189
+R024,aapke delivery partners ke paas khule paise nhi hote customer bhi kb tk khule paise dega how we arrange,Overall,None,Negative,false_positive_aspect,0.5901
+R025,mere area me blinkit 4 din pahle hi start hua hai beshak products ki range bahut badi hai par handling fee lagana galat hai small city me Mera 1st impression 40/100 hai,Overall,None,Positive,false_positive_aspect,0.823
+R027,bakwas experience pure product nahi milte so please don't buy this app,Overall,None,Negative,false_positive_aspect,0.5471
+R028,new number per order karna per sasta milega bad me mahenga milta hai,Overall,None,Positive,false_positive_aspect,0.6196
+R029,nice game ke game bahut achcha hai sabhi download Karen,Overall,None,Positive,false_positive_aspect,0.9831
+R031,sahi hai pahli bar ke liye,Overall,None,Positive,false_positive_aspect,0.9779
+R032,Mera experience bhut hi bekar tha nayka se .. nayka me jo bi office mentioned hue mene vo applied kiye fir bi vo offer muje ni mili or delivery bi time par ni ki gyi muje khud paket lene blue dard ke office jna padha or inke offer sb fake hai 👎👎👎,Overall,None,Negative,false_positive_aspect,0.5948
+R033,pathetic application ek order ko 15 -15 din rok ke rakhte hai na delivery karte hai na reject karte hai bus customer ko pareshan karte hai pathetic never shop with meesho,Overall,None,Negative,false_positive_aspect,0.6434
+R036,service hai aur fast service hai,Overall,None,Positive,false_positive_aspect,0.9803
+R037,This app is good but Bene order jis date par mangaya us date pe kya nahi aya why ? very disappointed 👎😡,Overall,None,Positive,false_positive_aspect,0.9313
+R038,good 👍 har cheez miljaya hai yaha bas kade chodkar I like it,Overall,None,Positive,false_positive_aspect,0.9826
+R039,ac hai par pement jada leta hai,Overall,None,Positive,false_positive_aspect,0.454
+R042,kripya karke mere ko offer diya karo,Overall,None,Negative,false_positive_aspect,0.5906
+R044,your only ready to show off gifts for big order but your team didn't deliver that ... aap delivery nhi krte gifts ki agar payment zayada ho very bad totally disappointed for this ...and i hope many more agree with this ...before download this app think about it,Overall,Negative,Positive,sentiment_mismatch,0.4384
+R045,yeha per subi chije mileti he magre kuch bedi chije nhi milti,Overall,None,Positive,false_positive_aspect,0.7082
+R047,jo magaya gya wo nhi tha,Overall,None,Negative,false_positive_aspect,0.6329
+R049,abhi tak to meesho theek tha lekin ab bahut kharab ho chuka hai maine abhi haldi order kiya tha jiska online payment bhi kar diya lekin status mein dikh nahin raha hai ki maine haldi powder order Kiya Hai,Overall,None,Negative,false_positive_aspect,0.5915
+R050,Yeh galat hai agar kuch mangla hai to 349 ka mangao information together charges lega palehe 99 ka tha wahi better tha 99ka kar do vahap bas itna,Overall,None,Negative,false_positive_aspect,0.5524
+R051,ismein ismein Jo Saman dikhaya jata Hai vahi Saman nahin diya jata hai,Overall,None,Negative,false_positive_aspect,0.5785
+R052,order baar-baar cancel hote hain aur book nahin Ho paate,Overall,None,Negative,false_positive_aspect,0.7565
+R053,Very good service...orders time pe mil jaate hai.bas packaging thoda improve ho sakta hai,Overall,None,Positive,false_positive_aspect,0.982
+R055,Phone PE se blinkit money me paise bhej diye phir bhi order nahi ho raha hai.,Overall,None,Negative,false_positive_aspect,0.53
+R057,refrel cod nhi aata hai,Overall,None,Negative,false_positive_aspect,0.6748
+R058,main 4saal sa kriho yaha sa grocery shopping or acha experience rahe haa mere abtk,Overall,None,Positive,false_positive_aspect,0.9835
+R059,Khandwa me blinkit available hai par aa nhi raha fir kai ka app bakwaas,Overall,None,Negative,false_positive_aspect,0.4587
+R061,ye bahut jaldi aa jata hai bahut achcha hai,Overall,None,Positive,false_positive_aspect,0.9818
+R062,10 minutes se delivery time 14 minute hi show ho rha hai 😂😂,Overall,None,Positive,false_positive_aspect,0.9081
+R063,so good product i think hame ghar decoration ke liye ya chote baccho ke kapre ke liye yai ek aachaa option hai wo bhi lowest price mai🙏 Thank u meesho,Overall,None,Positive,false_positive_aspect,0.9756
+R064,bhot gtiya Sanam beja h rsgula mangvaya tha bilkul khrab diye h,Overall,None,Negative,false_positive_aspect,0.7576
+R065,itna achcha bhi nahin Hai,Overall,None,Positive,false_positive_aspect,0.9067
+R067,Mera account apne aap q udd jara hai this is so frustrating even after paying u ppl showing notification of paylater again again so much phones !!! wt is this behaviour now I'm not able to use app why??,Overall,None,Positive,false_positive_aspect,0.3748
+R068,nyka ke product best hai👍👍,Overall,None,Positive,false_positive_aspect,0.9745
+R069,Mera prodect nhi aa raha hh,Overall,None,Negative,false_positive_aspect,0.5934
+R070,Bekar hai pahle price kam hota hai 2 din baad price badha dete hai,Overall,None,Negative,false_positive_aspect,0.7184
+R071,"bekar hai, sab kuch out of stock rehta hai.",Overall,None,Negative,false_positive_aspect,0.7841
+R072,kuch samj me nahi aata butt boht achaa h,Overall,None,Positive,false_positive_aspect,0.9182
+R073,nyka hamesha ache se product deliver krta h lekin ye fast express ke chakkar m packaging achi nh h open product deliver huye h product par taping kr di gyi h smjh hi nh aa rha use h open h kya h,Overall,None,Positive,false_positive_aspect,0.9661
+R074,"- Hindi me accha lagega: Bahut acchi app hai. Olay cream original mili, ghar pe cash de diya. Delivery fast thi. Thank you Nykaa!",Overall,None,Positive,false_positive_aspect,0.9667
+R076,order cancel karne ka koi option hi nahi hai...agar bache ne galti se order Kiya to ky karna hai .vo agar assistant se pucho to vo bolte ham ham apki isme koi help nahi kar sakte...ky baat hue bhai...very very despointed,Overall,None,Negative,false_positive_aspect,0.5322
+R077,delivery very slow because meine 2 sep ka order kya hai aur ajj 9sep hai abhi thk nhi ayea pehle bola tha 7 sep ko ayega abhi thk nhi ayea,Overall,None,Negative,false_positive_aspect,0.6386
+R078,bohot bàdhiyà bus thoda samàn ke rate kàm kàren,Overall,None,Positive,false_positive_aspect,0.9631
+R079,abhi to tik hai axa hai,Overall,None,Positive,false_positive_aspect,0.9765
+R080,product return krna bohot hi difficult hai... kbhi nyka se product ab nhi mangwaungi...,Overall,None,Negative,false_positive_aspect,0.5432
+R081,refund hi nahin diya hai,Overall,None,Negative,false_positive_aspect,0.6315
+R082,app hai ki koi photo download mat Karna,Overall,None,Negative,false_positive_aspect,0.7291
+R085,"refund process is too good and quick, products qualities also good, and one thing that I really appreciate is delivery, some time little bit delay ho jata hai but rare hi case me , baki sb perfect hai",Overall,None,Positive,false_positive_aspect,0.9869
+R087,Meesho No more Providing Affordable Rate Product..iss Sasta Amazon and Flipkart par mil Raha hai.,Overall,None,Positive,false_positive_aspect,0.8395
+R088,is app per Saman bahut mahanga mahanga rahata hai,Overall,None,Positive,false_positive_aspect,0.9844
+R089,kuchh kam ka nahi ha,Overall,Negative,Positive,sentiment_mismatch,0.5105
+R090,nykaa app bahut easy to use hai products ki variety achchi hai offers bhi milte rehte hai aur delivery experience bhi achha Raha makeup aur beauty shopping ke liye mujhe app kaafi useful laga,Overall,None,Positive,false_positive_aspect,0.986
+R091,"app accha hai , delevery time par aati hai , lekin Packaging Bahut he kharab hai matlab packaging hai he nahi seedha product Haath main thama dete hai koi packaging hoti he nahi",Overall,None,Positive,false_positive_aspect,0.4358
+R098,Misso app kharab product bhejta hai,Overall,None,Negative,false_positive_aspect,0.7714
+R099,dekhty hai expensive app ko,Overall,None,Positive,false_positive_aspect,0.7291
+R489,ab uninstall kr rhi hun myntra credit ka limit lga diya hai,Overall,None,Negative,false_positive_aspect,0.6691
+R490,Purple ek bad bekar aap h es se mene 5 bar order kiya h 7000 h pr ek bar bhi delivery nhi huei h order ki har bar undelivered hi hota h jb delivery nhi krni hoti h to order hi q lete h kuch kre order lete h to deliver bhi kiya kre es se castomer pareshan hote h,Overall,Negative,None,missed_aspect,
+R491,login nhi ho raha hai jald theek kare,Overall,None,Negative,false_positive_aspect,0.7115
+R492,Ye china company hai Quality 3rd class hai Don't buy Lenskart Don't waste your Money,Overall,Negative,Positive,sentiment_mismatch,0.7068
+R493,galti se bhi is app se kuchh mat khareed lena Maine order kiya tha aur phone pay bhi kar diya tha aur ek ek din karke date aage badhaye Ja Rahe the FIR isliye maine cancel Kiya order aur mere paise bhi mujhe wapas nahin mile aur is app mein itna bekar hai ki ismein call karke kuchh poochh bhi nahin sakte kya hai kya nahin aur yah bhi hai ki agar aapko Koi product inhone bhej diya hai aur vah aapko pasand nahin Aaye to aap pasand nahin aaya to bhi aap use return kar hi nahin sakte,Overall,None,Negative,false_positive_aspect,0.6988
+R499,"product acche nahi lag rhe hai, clothes ki quality acchi nhi aa rahi hai aur rate bhi jyada hai bar bar return krana pad rha hai as compared to meesho",Overall,None,Negative,false_positive_aspect,0.3484
+R501,Delivery let Hoti hai 😈 Delivery boy raste mein aake vapis chala jata hai 😈,Overall,None,Positive,false_positive_aspect,0.972
+R502,kyunki kaha tha ki ek rupaye mein beauty product hai lekin vah rs 1 nahin jitna ka de raha hai aur bol raha tha ki rs 1,Overall,None,Negative,false_positive_aspect,0.5921
+R504,time per aap mera order pahuncha dena,Overall,None,Negative,false_positive_aspect,0.5622
+R505,product ache hai but 200 price hai to 300 le lete hai ye log or gift milega karke or add karne bolte hai or add karo to price uske actual price se jyada ho jata hai delivery charge hi 60 hai mehnge product pe thoda discount hona chahiye sirf likhne se nhi hota hai atleast expensive product per 30 rupees dilivery charge lena chahiye this is why iam disappointed 😞,Overall,None,Negative,false_positive_aspect,0.3583
+R507,packing acchi thi product bhi acche Hain but ek problem hai delivery ki delivery wale Ne mujhe 11:00 call karke 2:00 aaya dene,Overall,None,Positive,false_positive_aspect,0.948
+R511,ye daulut nhi ho rah hai,Overall,None,Negative,false_positive_aspect,0.5409
+R512,"Worst experience ever. I have been a regular customer of Myntra, but a very big scam happened to me. I ordered a Levi's long pant and shirt on prepaid. The delivery agent did not call me, and I did not receive any email. But it is showing “delivered” in my account. I called customer care many times, but they only keep giving me new time and dates. Until today, I have not received my items. At least they should tell me which delivery office the parcel went to. This is a very big scam with me..",Overall,None,Negative,false_positive_aspect,0.8062
+R513,bekar app ha ye time me order nahi a ate h isme,Overall,None,Negative,false_positive_aspect,0.6865
+R514,abhi to sab shi h lekin dekhte h thoda aur use karke,Overall,Neutral,Positive,sentiment_mismatch,0.862
+R516,meesho pe kuch order karne jao to login karne batara bar bar so koi help karo is problem ko solve karne me,Overall,None,Negative,false_positive_aspect,0.6114
+R517,Products are great but their delivery partners are scamming their customers. (Actually BEWAKOOF bana rahe hai). Their courier partners are printing fake invoices and charging for prepaid orders too. Please be careful guys. Check your packages and your payment info in the respective app before paying the courier guy.,Overall,None,Negative,false_positive_aspect,0.3867
+R518,panir roti order kiya tha but roti acchi nahi aayi bhut bekar thi,Overall,None,Negative,false_positive_aspect,0.7438
+R519,Sir ye app download nai ho rha ha,Overall,None,Negative,false_positive_aspect,0.6718
+R523,bhot hi bekar service hai koi chat support nahi ekdam bakwass service,Overall,None,Negative,false_positive_aspect,0.8323
+R524,yah location nahin batata gaon Mein 🥲,Overall,None,Negative,false_positive_aspect,0.6227
+R525,Aapki Tshirt Mein 3XL ka size Kyon Nahin Aata ?,Overall,None,Negative,false_positive_aspect,0.5101
+R526,Mera order out of delivery area bta rha h refund b nhi de rhe h . please give my money or order . costumer care service is not good. second time order h Mera. address b change nhi kr rhe. ager area m delivered nhi tha to pahle hi accept nhi krna tha. mene online payment b kr diya . kuch to response Dena chahiye atleast na hi msg kr skte ho AP na hi cl kr skte ho . na hi apko koi cl aata h. product nhi mil rha to atleast cancel to krdo kuch b nhi,Overall,None,Negative,false_positive_aspect,0.7963
+R527,"Overall quit ok app. 1. Has bugs - quite often they show large number of phones but with remark ""Currently Undeliverable at your location"" !!! this despite choosing ""Exclude out of stock"". irritating and frustrating. if you cannot deliver why are you showing it to me. for my general product info I have Google. When I come to you I want to know if can buy from you. And one off product is understandable. All products say the same. It's like telling me aapko nahi bechunga.",Overall,Neutral,Positive,sentiment_mismatch,0.4585
+R530,Amazon application marry mobile me update nahi ho Raha Hai Mary divided make Kam nahi Kar Raha Hai,Overall,None,Negative,false_positive_aspect,0.7431
+R531,ghatiya delivery nhi karni customer care number nhi h kya h ye bakwas,Overall,None,Negative,false_positive_aspect,0.795
+R534,bekar App hai mera account black kar diya hai mere ballet me 200 rupaye the best hotel gaya hai is liye ise mat Download karo,Overall,None,Negative,false_positive_aspect,0.6329
+R535,inki product magwaya and wo khrab aae ab mujhe sahi product chahye to inke customer care wale return daal de aap exchange daal de aap kar k refund process kar rahe he mujhe mera product chahye to ab wo ni mil sakta uske lie wo mujhe offer price wapas karege n fir se me purchase karu n usme ye he single product loge to 100 extra pay karo ya same price me chahye fir se offer me lo extra tshirt jo ki ni chahye mujhe mere 2 product inki galti se galat aae he 0 star. Ticket ID - 3424415,Overall,None,Negative,false_positive_aspect,0.674
+R536,Snapdeal app mein my rating change karne Ko nahin milta Hai,Overall,None,Positive,false_positive_aspect,0.9498
+R538,achcha hai per saman mahanga bechta hai,Overall,None,Negative,false_positive_aspect,0.3317
+R539,Jesa naam wesa kaam Bewakoof hi bnarhe ye product rating ke time pe jb me rate krrha tha aap kuch bhi rate krro aap use change ni kr skte glti se agar aapne 5 star touch krliya then back ni kr skte aayega you already rated this product 🤣🤣🤣,Overall,None,Negative,false_positive_aspect,0.4532
+R541,sahi aap hai mast hai per free delivery 149 me deta hai 🥲 per,Overall,None,Positive,false_positive_aspect,0.8925
+R542,"very disappointed. pehle bolte hai ki free gifts bhi denge aur phir order confirm hone k baad, they cancel out the free gifts",Overall,None,Negative,false_positive_aspect,0.7911
+R543,flip kart band hone wala hain kya customer care number bhi nhi or searching se camra bhi gaayab hain,Overall,None,Negative,false_positive_aspect,0.6651
+R544,muze emi option chahiye tha wo nahi mila,Overall,None,Negative,false_positive_aspect,0.6663
+R546,bekar h use kiya sanam late hai,Overall,None,Negative,false_positive_aspect,0.7953
+R548,price wise bhut acha h Swiggy,Overall,None,Positive,false_positive_aspect,0.9791
+R549,ge ghatiya app h koi bhi product ka pickup karne nhi aata. Or helpcenter se baat karte h to kahte hi ki pickup ho jayega,Overall,None,Negative,false_positive_aspect,0.7669
+R550,Bahut hi ghatiya app hai Mera paisa refund nahi kar raha hai Customer service center wale bade hi battameech hai sale kameene chor Sale kam se kam ek mahina ho gaya refund nahi aaya kamino sharam karo,Overall,None,Negative,false_positive_aspect,0.7797
+R552,ok ok ok but bhot mnange kapde hai or quantity kam,Overall,None,Positive,false_positive_aspect,0.9771
+R553,"ye app time prr order nhi pahuchata h .............,...... ye kisi kaam ka nhi hai..",Overall,None,Negative,false_positive_aspect,0.5462
+R556,ha h to thik thak par ye kabhi kabhi dhoka bhi kar deta h messo,Overall,Neutral,Negative,sentiment_mismatch,0.6123
+R562,bhai flipkart par oder ka opsan soh kar raha hai par oder par klik Kane par oder nahi dhekh raha hai kyu bhai,Overall,None,Negative,false_positive_aspect,0.6377
+R564,Amazon per 100 rupaye ki Sadi humko Amazon wale bheji jab ki uski kimat jabki uski sari return ki hui hai aur vah sari fati Hui bhi thi wapas ki aur uske paise abhi tak Dale nahin hai 15 din hone Ko aaye Paisa abhi tak Dale nahin hai account mein customer care per humko alag alag vidhayak Di jaati hai kya ham aapke paise a jaenge Tera 14 din mein lekin aate nahin hai customer care se hum jab bhi baat karta hai kya ham aapka saman bhej denge aapke saman nahin aate Hain kyunki yah log hamare sath,Overall,None,Negative,false_positive_aspect,0.8553
+R567,Yaar ye App Open nahi hot,Overall,None,Negative,false_positive_aspect,0.6647
+R568,dress ka ordar le liya or size ka pucha hi nhi,Overall,None,Negative,false_positive_aspect,0.673
+R569,I am really really disappointed with amazon. I usually buy books from this site. And my recent orders have been returned and cancelled without my consent. This ain't my main problem! My main problem is that one of the books in that order was for my exams which have started. And if their main problem was about the address than they should have tried to contact me. And now I am not able to cancel my remaining orders.,Overall,None,Negative,false_positive_aspect,0.7979
+R571,All things are good but kabhi kabhi disappoint karte hain team meesho wale,Overall,Neutral,Positive,sentiment_mismatch,0.9692
+R575,Cod ya pod na hone ke karan saman nahi kharid pa rahe he. Eliye 3 star.,Overall,None,Negative,false_positive_aspect,0.6146
+R577,isme bolate Hain ki sab rs 5 mein aaega bahut badhiya. par yeto 400 se 500 rs me aa rha hai very very bad..,Overall,Negative,Positive,sentiment_mismatch,0.9792
+R580,Missing products lkin fund return nhe deta aap koe download nhi kre,Overall,None,Negative,false_positive_aspect,0.6355
+R581,sub kuch thik hai bus jitne tarikh ko delivery dikha raha hai usi din delivery karne ko try kro ......baki sub kuch thik hai,Overall,Positive,Negative,sentiment_mismatch,0.3951
+R582,"The delivery is ok for me. It is my new experience for me. My first order was the product of sunscreen. Sunscreen is a good thing after a long time I am using this sunscreen. The way purple's instructions are awesome, very clear with the product. They watch the tracking and give information that the product is very respectful and kindly confirm the product is also the same as very 👍......... For me it is the right purchase app for me and my family. Thank you for your love and care.",Overall,None,Positive,false_positive_aspect,0.9855
+R584,15 se 20 Dino me bhi refund nahi aaya hai 24 hour ka claim karte hai jaisa inka name hai bewakoof vahi banate hai ye sab costumer ko,Overall,None,Negative,false_positive_aspect,0.5623
+R586,Sab bekar app hy bhut mehngy becta hy sb sy bekar in sab sy to messo hy best,Overall,Negative,Positive,sentiment_mismatch,0.3416
+R590,this is very durty app in the world and wast of time and mony koi bhi instol mat karna chiiii 😡,Overall,Negative,Positive,sentiment_mismatch,0.9632
+R594,some products may be jesa dikhta he vesa bilkul ni hota he copy pis or alg colour k parcel received hote he,Overall,None,Negative,false_positive_aspect,0.5661
+R596,dilevery boy mere 300 rupy kha gya,Overall,None,Negative,false_positive_aspect,0.6955
+R597,very nice bhai sahi time par pahuche hai very good 👍😊👍😊👍😊👍😊👍👍😊😊👍😊👍😊😊👍😊👍😊👍😊😊👍😊👍😊😊👍👍😊😊👍👍😊😊😊😊👍👍👍👍👍👍👍👍 very nice bhai please 🥺 🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺 hai very good 👍👍😊👍👍😊👍😊👍😊😊👍😊😊👍😊👍😊😊👍😊😊👍😊👍😊😊👍😊👍😊😊👍😊👍😊😊👍 very good 😊😊😊👍😊👍😊👍😊😊😊😊 u r so Kumar Sharma good 😊😊👍 hai very nice bhai sahi time par pahuche hai very good morning 🌄🌅🌄🌅🌄🌅🌄🌄🌅 hai very good 😊😊👍😊👍😊👍👍😊👍😊👍😊😊👍👍😊,Overall,None,Positive,false_positive_aspect,0.9797
+R598,kuch bhi sasta nahi hai thik thik hai,Overall,None,Negative,false_positive_aspect,0.5355
+R599,bakwaas app hai first delivery time se delivery ho gaya but 2nd 15 din ho gaya ghatiya 🦶🏻😡,Overall,Negative,Positive,sentiment_mismatch,0.9276
+R600,Yeh bohte hi bedya h isam casbak bhi milta h,Overall,Positive,Negative,sentiment_mismatch,0.5209
+R601,"App Download karne ke baad, login karne par O T P Nhi Aa Rha hai kya kare Mane 4-5 Time try kar liya par ek baar bhi O T P nhi aya hai Kya kare 🥴🥴🥴 Bekar hai bhai sahab OTP hi nhi arha hai login kaise kare 🥴 Nhi Aarha hai O T P🫥😮‍💨😤",Overall,None,Negative,false_positive_aspect,0.6983
+R602,"amazon,ka dilevri or sama ka ka bahut achchha he dhnyavad ,, keshav rathod ,,",Overall,None,Positive,false_positive_aspect,0.9853
+R603,yah app mein jo delivery rahata hai na vah 5 minut dikhate hain lekin 5 minut mein aate nahin Hai,Overall,None,Negative,false_positive_aspect,0.6756
+R604,"Worst delivery experience! 😡 Order ko baar-baar self-pickup dikha diya, jabki maine kabhi self-pickup nahi kaha. Multiple times customer care se contact kiya, complaint bhi ki, phir bhi delivery nahi hui. Har baar bas 48–72 hours wait karne ko bol rahe hain. Purplle aur courier partner ki coordination bahut poor hai. Very disappointing!",Overall,None,Negative,false_positive_aspect,0.7897
+R608,bhut acha tha product ...,Overall,None,Positive,false_positive_aspect,0.9748
+R611,items kuch jada expensive hai agar quality ko dekha jae to .. sabhi products ki quality k hisab se price jada h,Overall,None,Positive,false_positive_aspect,0.8756
+R612,aapke dwara pahle bahut acche free baby gift aate the chai kaise bhi shopping karo ab pata nahin kyon a free baby gifts mein only marksheet dete Ho Jo bilkul Bhi Mujhe comfortable aur achcha nahin lagta Hai,Overall,None,Positive,false_positive_aspect,0.9045
+R614,mene 1product purchase Kiya but usme cancel dikha rha tha or vo delever ho gya or febric bhot bekar nikla mere pesse waist ho kue ki usme return ka koi operation nhi aaya mene complaint bhi ki but kn hua 😐😐,Overall,None,Negative,false_positive_aspect,0.6144
+R615,achcha nahin Hai call nahin lagta,Overall,None,Positive,false_positive_aspect,0.7588
+R617,Esame saman wapasi ka sistam nahi he Saman lene ke bad mistek se dusra saman aa jay to wapas nhi karta,Overall,None,Negative,false_positive_aspect,0.5289
+R618,achha hi magr utna nhi :) :]?,Overall,Neutral,Positive,sentiment_mismatch,0.6075
+R619,maine app ko downloding kar diya hai aur sab kaam kar diya hai dosto app bhi kal lonive aap,Overall,None,Negative,false_positive_aspect,0.6537
+R622,main apna pura address daal rha hun fr bhi bar bar keh rha hai ki complete address daalo....issee fix kro,Overall,None,Negative,false_positive_aspect,0.7004
+R626,Ye app hamne download kiya hai but is app me photo jldi dikha hi nhi rha hai ham ise shopping kaise krenge aur delivery bhut slow hai hamne 26 july ku order kiya delivery time 6 August ko hai iski delivery bhut hi slow hai aur isme jada jada product kharab aa rhe hai kuch hi product shi aa rhe hai,Overall,None,Negative,false_positive_aspect,0.4732
+R627,mera order aa hi nahi raha hai me 3 baar ek product ko order kar chuka hun or ye aake hi nahi de raha Tommorow Tommorow kar raha hai my worst expirence on Amazon,Overall,Negative,None,missed_aspect,
+R628,app is good but.... meine galti se return request dal dii...and meine bahot try Kiya lekin vo return request cancel nahi ho rahi..or koi option bhi nahi mil rhaa...,Overall,Positive,Negative,sentiment_mismatch,0.5482
+R632,Muja mara refer and earn ka point nahi Mila pending ma ha,Overall,None,Negative,false_positive_aspect,0.4053
+R634,product to ache milte hai lekin online payment hi hota hai n ki cash on delivery 🚚 😔😔😢,Overall,None,Positive,false_positive_aspect,0.8444
+R635,Open hi nhi ho rha he bar bar location mang rha he or loketion pr ruka hua he,Overall,None,Negative,false_positive_aspect,0.7249
+R636,miso pe ak dusre ko comment krne ka option do pls ham comment me baat kr sake,Overall,None,Negative,false_positive_aspect,0.6205

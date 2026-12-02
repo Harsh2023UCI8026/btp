@@ -4,6 +4,27 @@
 **Type:** B.Tech Project (BTP)
 **Main target:** 🎯 **Publish a research paper at the BHASHA Workshop, ICON 2026**
 
+> **Status reconciliation (7 October 2026):** This plan's checklist was written before the final dataset and model run. The current repository contains a 1,018-review dataset and multi-seed benchmark results. The selected local XLM-R checkpoint (seed 2026) has validation Aspect+Sentiment F1 **0.4958** and held-out test Aspect+Sentiment F1 **0.487**; the checkpoint itself is excluded from Git. Several unchecked items below are historical and need team review. The official [BHASHA 2026 submission page](https://bhasha-workshop.github.io/submission.html) currently lists **15 October 2026** as the paper deadline.
+
+### Current handoff
+
+| Item | Current state |
+|---|---|
+| Dataset and split | 1,018 reviews: 668 train, 118 validation, 232 test |
+| Benchmark | TF-IDF test Aspect+Sentiment F1 0.494; XLM-R three-seed mean 0.481 ± 0.005; MuRIL 0.323 ± 0.092 |
+| Inference checkpoint | Validation-selected XLM-R seed 2026 is installed locally and ignored by Git; its test F1 is 0.487 as a single run |
+| Error review | Checkpoint-specific test metrics and review/category mismatches are in `results/checkpoint_seed2026_test_metrics.json` and `results/checkpoint_seed2026_test_errors.csv`; annotators should review cases before anyone changes labels |
+| Dashboard and API | Vercel dashboard and ZeroGPU/Gradio API integration are prepared under `deploy/zerogpu/`; actual Space creation, checkpoint upload, Vercel secrets, and production redeploy require the team's authenticated Hugging Face/Vercel accounts |
+| Presentation | A 12-slide B.Tech draft is in `slides/`; add institutional details only if the school requires them |
+| Research paper | The students write the paper text and disclose AI assistance under the team agreement above |
+
+### Immediate pending work
+
+1. The team should review the error examples, especially low-support categories, against the annotation guidelines.
+2. Finish the free ZeroGPU deployment by following `deploy/zerogpu/README.md`. Hugging Face documents 5 GPU-minutes/day for authenticated free users and 2 GPU-minutes/day for unauthenticated requests; all public-site requests authenticated through the account share its 5-minute quota. This is GPU time, not a guaranteed number of reviews. See the [ZeroGPU limits](https://huggingface.co/docs/hub/spaces-zerogpu) and [Spaces API docs](https://huggingface.co/docs/hub/spaces-api-endpoints), checked 7 October 2026.
+3. The students should finish and get supervisor/co-author review of the paper before the official 15 October 2026 deadline, if that venue remains the target.
+4. Reconcile the historical checkboxes below with the completed dataset and experiments. Do not claim the transformers beat the TF-IDF baseline on overall test Aspect+Sentiment F1.
+
 > Read this file fully once. It explains what the project is, why it matters, what is already done, and exactly what is left. Our team rule: **no internal deadlines, we finish everything as early as we can.** The only fixed dates are the conference dates below.
 
 ---
@@ -28,7 +49,7 @@ A system that reads a Hinglish review and gives a separate sentiment for **each 
 This is called **Aspect-Based Sentiment Analysis (ABSA)**.
 
 ### Why this is research (what is new)
-1. **New dataset:** the first (to our knowledge) aspect-level dataset of *real, romanised* Hinglish e-commerce app reviews. Existing Hinglish ABSA data is about restaurants and laptops, and the base paper's Hindi-English data is *translated* and written in *Devanagari script*.
+1. **New dataset:** to the best of our knowledge, an aspect-level dataset of *real, romanised* Hinglish e-commerce app reviews. Existing Hinglish ABSA data reviewed for this project is about restaurants and laptops, and the base paper's Hindi-English data is *translated* and written in *Devanagari script*.
 2. **Annotation study:** we found *where* labelling Hinglish reviews is hard (people agree on the feeling, but not always on the category) and fixed the rules.
 3. **Benchmark results:** first baseline scores for this task, with analysis (learning curve, SHAP word explanations).
 4. **Honest negative results:** inconsistent labels can mislead a model; a general retriever finds similar *wording*, not similar *topics*; the base paper's released code could not reproduce its results.
@@ -114,7 +135,7 @@ This is called **Aspect-Based Sentiment Analysis (ABSA)**.
 ### 4.1 Research and planning
 - [x] Literature review; research gap identified
 - [x] Base paper (CMF_HIT, Expert Systems with Applications, 2026) found and studied
-- [x] Base paper's code and data analysed: the released code is incomplete (random syntactic input, tokenizer output unused, simple concatenation instead of gated fusion, sentence-level outputs); the Hindi-English data is translated SemEval restaurant reviews in Devanagari script
+- [x] Base paper's code and data analysed: the released code differs from the paper's description in the inspected implementation (random syntactic input, tokenizer output unused, simple concatenation instead of gated fusion, and sentence-level outputs); the Hindi-English data is translated SemEval restaurant reviews in Devanagari script
 - [x] Venue chosen: BHASHA @ ICON 2026
 
 ### 4.2 Pilot data (round 1)

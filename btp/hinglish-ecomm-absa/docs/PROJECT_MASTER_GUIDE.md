@@ -1,6 +1,6 @@
 # Project Master Guide: Everything About This Project
 
-**One-line pitch:** We built the first (to our knowledge) dataset and model for finding *per-topic* sentiment in real, romanised Hinglish e-commerce reviews — not just one positive/negative label for the whole review — and we are honestly documenting what works, what doesn't, and why.
+**One-line pitch:** We built, to the best of our knowledge, a dataset and model for finding *per-topic* sentiment in real, romanised Hinglish e-commerce reviews — not just one positive/negative label for the whole review — and we are honestly documenting what works, what doesn't, and why.
 
 Use this file to answer **any** question about the project: in the mid-term viva, in front of the supervisor, or about the BHASHA paper plan. Everything is written in short points, in plain English.
 
@@ -17,7 +17,7 @@ Use this file to answer **any** question about the project: in the mid-term viva
 **Why this specific problem is new / a gap:**
 - Existing Hinglish sentiment data (e.g. SentiMix) gives only one label per message, and is from Twitter, not reviews.
 - Existing ABSA data for Hindi-English (ABSA-MIX, and the base paper CMF_HIT's data) is about **restaurants and laptops**, not shopping apps — and CMF_HIT's data turned out to be **translated from English and written in Devanagari script**, not the way people actually type Hinglish.
-- No one had built this for Indian e-commerce apps, with real user-written Hinglish, before.
+- To the best of our knowledge, prior work we reviewed had not built this for Indian e-commerce apps using real user-written Hinglish.
 
 ---
 
@@ -81,8 +81,8 @@ Use this file to answer **any** question about the project: in the mid-term viva
 - Works fully offline (single HTML file).
 
 ### 3.7 Base Paper Analysis (CMF_HIT)
-- We studied the released code/data of CMF_HIT (the current best method for this kind of task) hoping to use it as a baseline.
-- Found: the released Hindi-English data is **restaurant reviews translated from English**, written in Devanagari script (not how people actually type Hinglish); the released code does **not** implement the full architecture described in the paper (missing syntactic features, no real gated fusion, sentence-level not aspect-level output).
+- We studied the released code/data of CMF_HIT as a potential baseline.
+- The released Hindi-English data is **restaurant reviews translated from English**, written in Devanagari script (not how people actually type Hinglish); **the released code differs from the paper's description** in the inspected implementation (syntactic inputs, fusion, and sentence-level versus aspect-level outputs).
 - We reported this **factually, without accusing anyone** — a more complete version may exist privately. This is why we could not reproduce it directly, and why our own dataset is needed.
 
 ---
@@ -108,7 +108,7 @@ Use this file to answer **any** question about the project: in the mid-term viva
 ## 5. Progress-Report / Viva Questions — Ready Answers
 
 **Q: What is new/original in your project?**
-> We created (to our knowledge) the first aspect-level sentiment dataset of real, romanised Hinglish e-commerce reviews, with a tested annotation process, benchmark models, and an honest analysis of what makes this data hard — for both annotators and models.
+> To the best of our knowledge, we created the first aspect-level sentiment dataset of real, romanised Hinglish e-commerce reviews, with a tested annotation process, benchmark models, and an honest analysis of what makes this data hard — for both annotators and models.
 
 **Q: What exactly did you change compared to the base paper (CMF_HIT)?**
 > See Section 4 above — task level, category set, training details, and evaluation are all different, all for stated reasons tied to our data and goal.

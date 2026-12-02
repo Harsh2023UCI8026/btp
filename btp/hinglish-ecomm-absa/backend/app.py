@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 from contextlib import asynccontextmanager
+import os
 from pathlib import Path
 from typing import Any
 
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
@@ -42,6 +44,19 @@ app = FastAPI(
     version="1.0.0",
     description="Aspect sentiment inference using the checkpoint exported by notebook 06.",
     lifespan=lifespan,
+)
+allowed_origins = [
+    origin.strip()
+    for origin in os.getenv(
+        "ABSA_ALLOWED_ORIGINS", "https://review-saar.vercel.app"
+    ).split(",")
+    if origin.strip()
+]
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=allowed_origins,
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type"],
 )
 
 

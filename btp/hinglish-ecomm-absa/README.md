@@ -2,8 +2,8 @@
 
 **Aspect-Based Sentiment Analysis of Code-Mixed Hinglish E-commerce Reviews: A Dataset, Benchmark Models, and an Explainable, Retrieval-Aware Pipeline**
 
-B.Tech Project — [University Name] · [Semester/Year]
-Team: Arpita, Harsh, Punit · Supervisor: [Supervisor Name]
+B.Tech Project
+Team: Arpita, Harsh, Punit
 
 ---
 
@@ -32,7 +32,7 @@ This repo contains:
 | `results/` | Model metrics, learning curve, all figures |
 | `dashboard/` | The interactive dashboard (single HTML file, works offline) |
 | `report/` | Mid-term progress report |
-| `slides/` | Presentation deck |
+| `slides/` | B.Tech presentation draft (in progress) |
 | `docs/` | Extended project notes and Q&A reference |
 
 ## Key results (232-review held-out test set)
@@ -40,10 +40,10 @@ This repo contains:
 | Model | Aspect + Sentiment F1 |
 |---|---|
 | TF-IDF + Logistic Regression | 0.494 |
-| **XLM-R** (best, most stable) | **0.481 ± 0.005** |
+| XLM-R (3-seed mean ± SD) | 0.481 ± 0.005 |
 | MuRIL | 0.323 ± 0.092 |
 
-Full results, the annotation agreement study (κ: 0.55 → 0.68 after guideline revision), and an honest evaluation of our retrieval prototype are in `report/` and `results/`.
+The TF-IDF baseline is slightly higher on this test metric. The exported XLM-R checkpoint (seed 2026), selected using validation F1, scores 0.487 on the same held-out test set as a single run. It is the model used for live inference, not the test-set winner. Checkpoint-specific metrics and review/category errors are saved under `results/`. Full benchmark results, the annotation agreement study (κ: 0.55 → 0.68 after guideline revision), and the retrieval prototype evaluation are in `report/` and `results/`.
 
 ## Dataset summary
 
@@ -69,11 +69,11 @@ df = pd.read_csv("data/final_dataset.csv")
 
 ## Live inference dashboard
 
-The static dashboard can look up saved predictions offline, but new reviews need the trained checkpoint and the API. The final export cell in `notebooks/06_final_experiments.ipynb` now saves the validation-selected model and tokenizer. Follow [`backend/README.md`](backend/README.md) to copy that artifact into `artifacts/best_model/`, install `requirements-api.txt`, and run the dashboard/API on one local origin. Without the checkpoint, the site clearly marks new-review outputs as keyword estimates. Model weights are intentionally excluded from Git.
+The dashboard looks up saved predictions offline; new reviews need the trained checkpoint and API. In `notebooks/06_final_experiments.ipynb`, **“Load best model for explanation”** exports the validation-selected model and tokenizer to `SAVE_DIR/best_model` and prints the exact path. The later **“Export final results”** cell downloads the results JSON and CSV files; it does not export model weights. Follow [`backend/README.md`](backend/README.md) to run locally, or [`deploy/zerogpu/README.md`](deploy/zerogpu/README.md) to connect the Vercel dashboard to a free Hugging Face ZeroGPU API. The public Space loads weights from a private model repository, so the dataset and annotation files stay out of the deployment. Without the live API, the site labels new-review outputs as keyword estimates. Model weights are intentionally excluded from Git.
 
 ## Status
 
-This is ongoing work. Current focus: an aspect-aware retriever, a proper re-implementation of the base paper (CMF_HIT) as an additional baseline, and preparing a short paper describing the dataset and findings.
+This is ongoing work. The ZeroGPU/Vercel deployment bundle is prepared, but it still needs to be uploaded from an eligible authenticated Hugging Face account and connected to Vercel environment variables. Research work includes checking the annotation/error cases, reconciling the plan with completed experiments, and deciding whether to pursue the aspect-aware retriever or a CMF_HIT re-implementation. Students write the research paper; use the project guide for the agreed AI-assistance limits.
 
 ## Citation
 

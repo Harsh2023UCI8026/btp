@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 import torch
+from huggingface_hub import snapshot_download
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
 
@@ -38,8 +39,19 @@ def category_text(category: str) -> str:
 class AspectSentimentModel:
     """A single four-way classifier queried once for each review/aspect pair."""
 
-    def __init__(self, model_dir: str | Path | None = None) -> None:
-        self.model_dir = Path(model_dir or os.getenv("ABSA_MODEL_DIR", DEFAULT_MODEL_DIR)).expanduser()
+    def __init__(
+        self, model_dir: str | Path | None = None, device: str | None = None
+    ) -> None:
+        local_model_dir = model_dir or os.getenv("ABSA_MODEL_DIR")
+        model_repo_id = os.getenv("ABSA_MODEL_REPO_ID")
+        if local_model_dir:
+            self.model_dir = Path(local_model_dir).expanduser()
+        elif model_repo_id:
+            self.model_dir = Path(
+                snapshot_download(repo_id=model_repo_id, token=os.getenv("HF_TOKEN"))
+            )
+        else:
+            self.model_dir = DEFAULT_MODEL_DIR
         manifest_path = self.model_dir / "manifest.json"
         if not manifest_path.is_file():
             raise FileNotFoundError(
@@ -55,7 +67,9 @@ class AspectSentimentModel:
         if not self.categories or not all(isinstance(c, str) for c in self.categories):
             raise ValueError("Checkpoint manifest must list its aspect categories.")
 
-        self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        self.device = torch.device(
+            device or ("cuda" if torch.cuda.is_available() else "cpu")
+        )
         self.max_length = int(self.manifest.get("max_length", 128))
         self.batch_size = int(self.manifest.get("inference_batch_size", 32))
         self.tokenizer = AutoTokenizer.from_pretrained(self.model_dir, local_files_only=True)

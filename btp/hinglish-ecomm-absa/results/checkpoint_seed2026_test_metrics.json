@@ -1,0 +1,115 @@
+{
+  "checkpoint": {
+    "model": "XLM-R",
+    "seed": 2026,
+    "source": "fine-tuned checkpoint",
+    "validation_aspect_sentiment_f1": 0.49583333333333335
+  },
+  "test_split": {
+    "reviews": 232,
+    "metric_protocol": "Notebook 06 set-based evaluation over all 12 categories; no test labels modified."
+  },
+  "detection": {
+    "precision": 0.46337308347529815,
+    "recall": 0.7195767195767195,
+    "f1": 0.5637305699481866
+  },
+  "aspect_sentiment": {
+    "precision": 0.40034071550255534,
+    "recall": 0.6216931216931217,
+    "f1": 0.4870466321243523
+  },
+  "macro_category_f1": 0.4430510988520515,
+  "per_category": [
+    {
+      "category": "Delivery",
+      "precision": 0.4810126582278481,
+      "recall": 0.7169811320754716,
+      "f1": 0.5757575757575758,
+      "gold_mentions": 53
+    },
+    {
+      "category": "Price_Charges",
+      "precision": 0.5384615384615384,
+      "recall": 0.5384615384615384,
+      "f1": 0.5384615384615384,
+      "gold_mentions": 39
+    },
+    {
+      "category": "Offers_Discounts",
+      "precision": 0.6818181818181818,
+      "recall": 0.625,
+      "f1": 0.6521739130434783,
+      "gold_mentions": 24
+    },
+    {
+      "category": "Product_Quality",
+      "precision": 0.29069767441860467,
+      "recall": 0.7352941176470589,
+      "f1": 0.4166666666666667,
+      "gold_mentions": 34
+    },
+    {
+      "category": "Availability",
+      "precision": 0.2,
+      "recall": 0.07692307692307693,
+      "f1": 0.1111111111111111,
+      "gold_mentions": 13
+    },
+    {
+      "category": "Wrong_Missing_Item",
+      "precision": 0.1,
+      "recall": 0.09090909090909091,
+      "f1": 0.09523809523809525,
+      "gold_mentions": 11
+    },
+    {
+      "category": "Refund_Return",
+      "precision": 0.5833333333333334,
+      "recall": 0.9545454545454546,
+      "f1": 0.7241379310344828,
+      "gold_mentions": 22
+    },
+    {
+      "category": "Payment_Wallet",
+      "precision": 0.2631578947368421,
+      "recall": 0.38461538461538464,
+      "f1": 0.3125,
+      "gold_mentions": 13
+    },
+    {
+      "category": "Customer_Support",
+      "precision": 0.46153846153846156,
+      "recall": 0.8,
+      "f1": 0.5853658536585367,
+      "gold_mentions": 15
+    },
+    {
+      "category": "App_Experience",
+      "precision": 0.48936170212765956,
+      "recall": 0.39655172413793105,
+      "f1": 0.4380952380952381,
+      "gold_mentions": 58
+    },
+    {
+      "category": "Packaging",
+      "precision": 0.6666666666666666,
+      "recall": 0.2857142857142857,
+      "f1": 0.4,
+      "gold_mentions": 7
+    },
+    {
+      "category": "Overall",
+      "precision": 0.3302325581395349,
+      "recall": 0.797752808988764,
+      "f1": 0.4671052631578947,
+      "gold_mentions": 89
+    }
+  ],
+  "error_counts": {
+    "total_review_category_mismatches": 458,
+    "false_positive_aspect": 315,
+    "missed_aspect": 106,
+    "sentiment_mismatch": 37
+  }
+}

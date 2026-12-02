@@ -1,15 +1,12 @@
 {
-  "version": 2,
-  "builds": [
-    {
-      "src": "dashboard/index.html",
-      "use": "@vercel/static"
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/**/*.js": {
+      "maxDuration": 300,
+      "excludeFiles": "{artifacts/**,annotation/**,data/**,notebooks/**,report/**,results/**,slides/**,docs/**,deploy/**,backend/**,dashboard/**}"
     }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "/dashboard/index.html"
-    }
+  },
+  "rewrites": [
+    { "source": "/", "destination": "/dashboard/index.html" }
   ]
 }
